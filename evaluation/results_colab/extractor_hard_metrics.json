@@ -3,8 +3,8 @@
     "overall": {
       "json_validity": 1.0,
       "n": 60,
-      "destination_accuracy": 0.9,
-      "destination_f1": 0.9444444444444444,
+      "destination_accuracy": 0.9333333333333333,
+      "destination_f1": 0.9636363636363636,
       "days_accuracy": 0.9,
       "days_f1": 0.9245283018867925,
       "budget_dzd_accuracy": 0.8,
@@ -13,8 +13,8 @@
       "interests_f1": 0.8732394366197184,
       "group_accuracy": 0.8,
       "group_f1": 0.8686868686868686,
-      "all_fields_accuracy": 0.8233333333333335,
-      "macro_f1": 0.8929663271814974
+      "all_fields_accuracy": 0.8300000000000001,
+      "macro_f1": 0.8968047110198812
     },
     "per_language": {
       "ar": {
@@ -52,8 +52,8 @@
       "en": {
         "json_validity": 1.0,
         "n": 24,
-        "destination_accuracy": 0.8333333333333334,
-        "destination_f1": 0.9,
+        "destination_accuracy": 0.875,
+        "destination_f1": 0.9268292682926829,
         "days_accuracy": 0.875,
         "days_f1": 0.9047619047619048,
         "budget_dzd_accuracy": 0.9166666666666666,
@@ -62,14 +62,14 @@
         "interests_f1": 0.9538461538461539,
         "group_accuracy": 0.7083333333333334,
         "group_f1": 0.8205128205128205,
-        "all_fields_accuracy": 0.8416666666666666,
-        "macro_f1": 0.9018706874520829
+        "all_fields_accuracy": 0.85,
+        "macro_f1": 0.9072365411106194
       },
       "fr": {
         "json_validity": 1.0,
         "n": 13,
-        "destination_accuracy": 0.8461538461538461,
-        "destination_f1": 0.9090909090909091,
+        "destination_accuracy": 0.9230769230769231,
+        "destination_f1": 0.9565217391304348,
         "days_accuracy": 0.9230769230769231,
         "days_f1": 0.9565217391304348,
         "budget_dzd_accuracy": 0.9230769230769231,
@@ -78,8 +78,8 @@
         "interests_f1": 0.7272727272727273,
         "group_accuracy": 0.7692307692307693,
         "group_f1": 0.8421052631578948,
-        "all_fields_accuracy": 0.8,
-        "macro_f1": 0.8764718119409196
+        "all_fields_accuracy": 0.8153846153846154,
+        "macro_f1": 0.8859579779488247
       },
       "mixed": {
         "json_validity": 1.0,

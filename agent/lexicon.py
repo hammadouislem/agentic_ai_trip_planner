@@ -1,8 +1,6 @@
 """Multilingual vocabulary (en / fr / ar / darija) shared by the data generator and the rule extractor."""
 
-# Wilayas with places in the catalogue -> names per language. "ar_wilaya" is the wilaya name as written in
-# the DuksMaps data (used by data/build_catalog.py); "alt" holds extra spellings people type.
-# Only the first 9 (config.CITIES) appear in the synthetic training/eval requests.
+
 CITY_ALIASES = {
     "Algiers": {"en": "Algiers", "fr": "Alger", "ar": "الجزائر العاصمة", "darija": "dzayer", "ar_wilaya": "الجزائر", "alt": ["alger centre", "el djazair", "dzair", "العاصمة"]},
     "Constantine": {"en": "Constantine", "fr": "Constantine", "ar": "قسنطينة", "darija": "qsentina", "ar_wilaya": "قسنطينة", "alt": ["ksentina", "qsantina"]},

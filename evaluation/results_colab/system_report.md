@@ -1,6 +1,6 @@
 # System evaluation
 
-Run: `{"date": "2026-11-21T14:43:13", "python": "3.13.16", "llm_backend": "hf", "planner_mode": "select", "base_model": "Qwen/Qwen2.5-1.5B-Instruct", "use_mcp": true, "lora": true, "recommender": true, "start_date": null, "n_requests": 20, "n_seeds_random": 5}`
+Run: `{"date": "2026-11-30T22:25:13", "python": "3.13.16", "llm_backend": "hf", "planner_mode": "select", "base_model": "Qwen/Qwen2.5-1.5B-Instruct", "use_mcp": true, "lora": true, "recommender": true, "start_date": null, "n_requests": 20, "n_seeds_random": 5}`
 
 ## Extraction on the test requests
 
@@ -36,37 +36,37 @@ Run: `{"date": "2026-11-21T14:43:13", "python": "3.13.16", "llm_backend": "hf", 
 
 | system         |   constraint_satisfied |   feasible |   ok_budget |   ok_hours |   ok_daily_time |   ok_unknown_ids |   interest_match |   grounding |   tool_call_accuracy |   n_stops |   empty_days |   unknown_price_share |   unknown_hours_share |   latency_s |
 |:---------------|-----------------------:|-----------:|------------:|-----------:|----------------:|-----------------:|-----------------:|------------:|---------------------:|----------:|-------------:|----------------------:|----------------------:|------------:|
-| full_system    |                      1 |          1 |           1 |       1    |             1   |              1   |            0.539 |       0.949 |                    1 |      5.15 |         0.4  |                     1 |                 0.951 |       6.6   |
-| no_recommender |                      1 |          1 |           1 |       1    |             1   |              1   |            0.521 |       0.95  |                    1 |      4.15 |         0.52 |                     1 |                 0.956 |       1.877 |
-| no_rag         |                      1 |          1 |           1 |       1    |             1   |              1   |            0.595 |       0     |                    1 |      5.2  |         0.65 |                     1 |                 0.962 |       1.755 |
-| no_validator   |                      1 |          1 |           1 |       1    |             1   |              1   |            0.539 |       0.949 |                    1 |      5.15 |         0.4  |                     1 |                 0.951 |       2.209 |
-| plain_llm      |                      0 |          0 |           1 |       0.15 |             0.4 |              0.7 |            0.468 |       0.536 |                  nan |      9.75 |         0    |                     1 |                 0.954 |      24.399 |
+| full_system    |                    1   |          1 |           1 |       1    |             1   |             1    |            0.519 |       0.941 |                    1 |      4.9  |         0.2  |                   1   |                 0.982 |       6.926 |
+| no_recommender |                    1   |          1 |           1 |       1    |             1   |             1    |            0.458 |       0.944 |                    1 |      3.96 |         0.41 |                   1   |                 0.966 |       1.966 |
+| no_rag         |                    1   |          1 |           1 |       1    |             1   |             1    |            0.562 |       0     |                    1 |      4.25 |         0.75 |                   1   |                 0.977 |       1.669 |
+| no_validator   |                    1   |          1 |           1 |       1    |             1   |             1    |            0.519 |       0.941 |                    1 |      4.9  |         0.2  |                   1   |                 0.982 |       2.069 |
+| plain_llm      |                    0.1 |          0 |           1 |       0.15 |             0.5 |             0.65 |            0.333 |       0.528 |                  nan |      9.15 |         0.35 |                   0.9 |                 0.85  |      29.305 |
 
 ## 95% bootstrap CIs over requests
 
 | system | constraint_satisfied | interest_match | grounding | n_stops |
 |---|---|---|---|---|
-| full_system | 1.000 [1.000, 1.000] | 0.539 [0.411, 0.661] | 0.949 [0.904, 0.986] | 5.150 [4.250, 6.100] |
-| no_recommender | 1.000 [1.000, 1.000] | 0.521 [0.401, 0.638] | 0.950 [0.923, 0.974] | 4.150 [3.720, 4.600] |
-| no_rag | 1.000 [1.000, 1.000] | 0.595 [0.458, 0.727] | 0.000 [0.000, 0.000] | 5.200 [4.350, 6.050] |
-| no_validator | 1.000 [1.000, 1.000] | 0.539 [0.411, 0.661] | 0.949 [0.904, 0.986] | 5.150 [4.250, 6.100] |
-| plain_llm | 0.000 [0.000, 0.000] | 0.468 [0.339, 0.602] | 0.536 [0.378, 0.697] | 9.750 [8.000, 11.700] |
+| full_system | 1.000 [1.000, 1.000] | 0.519 [0.390, 0.652] | 0.941 [0.882, 0.986] | 4.900 [4.000, 5.950] |
+| no_recommender | 1.000 [1.000, 1.000] | 0.457 [0.310, 0.604] | 0.944 [0.922, 0.965] | 3.960 [3.610, 4.310] |
+| no_rag | 1.000 [1.000, 1.000] | 0.562 [0.424, 0.701] | 0.000 [0.000, 0.000] | 4.250 [3.650, 4.900] |
+| no_validator | 1.000 [1.000, 1.000] | 0.519 [0.390, 0.652] | 0.941 [0.882, 0.986] | 4.900 [4.000, 5.950] |
+| plain_llm | 0.100 [0.000, 0.250] | 0.333 [0.212, 0.461] | 0.528 [0.355, 0.706] | 9.150 [6.500, 12.000] |
 
 ## Full system minus each system (paired bootstrap; p = two-sided)
 
 | system | constraint_satisfied | interest_match | grounding | n_stops |
 |---|---|---|---|---|
-| no_recommender | +0.000 [+0.000, +0.000] p=1.000 | +0.018 [-0.090, +0.118] p=0.711 | -0.001 [-0.054, +0.047] p=0.977 | +1.000 [+0.290, +1.720] p=0.003 |
-| no_rag | +0.000 [+0.000, +0.000] p=1.000 | -0.056 [-0.123, +0.000] p=0.052 | +0.949 [+0.904, +0.986] p=0.000 | -0.050 [-0.700, +0.550] p=0.947 |
+| no_recommender | +0.000 [+0.000, +0.000] p=1.000 | +0.062 [-0.060, +0.174] p=0.299 | -0.003 [-0.062, +0.048] p=0.950 | +0.940 [+0.170, +1.800] p=0.017 |
+| no_rag | +0.000 [+0.000, +0.000] p=1.000 | -0.042 [-0.101, +0.013] p=0.137 | +0.941 [+0.882, +0.986] p=0.000 | +0.650 [-0.050, +1.500] p=0.087 |
 | no_validator | +0.000 [+0.000, +0.000] p=1.000 | +0.000 [+0.000, +0.000] p=1.000 | +0.000 [+0.000, +0.000] p=1.000 | +0.000 [+0.000, +0.000] p=1.000 |
-| plain_llm | +1.000 [+1.000, +1.000] p=0.000 | +0.071 [-0.054, +0.200] p=0.287 | +0.413 [+0.241, +0.577] p=0.000 | -4.600 [-6.700, -2.750] p=0.000 |
+| plain_llm | +0.900 [+0.750, +1.000] p=0.000 | +0.186 [+0.038, +0.349] p=0.012 | +0.413 [+0.228, +0.591] p=0.000 | -4.250 [-7.650, -1.100] p=0.007 |
 
 ## Example successes
-- **t01** (llm_select, 0 replans): [{"id": "imedghassen", "start": "09:00", "note": "Madghacen practical info: opening hours not available in open data; admission price not available in open data; outdoor archaeological site, plan about 2.5 hours."}]
-- **t02** (llm_select, 0 replans): [{"id": "sidi_mcid_bridge", "start": "09:00", "note": "Pont Sidi M'Cid (Constantine): Sidi M'Cid Bridge is a 164-metre-long (538 ft) suspension bridge across the Rhumel River in Constantine, Algeria. It was opened to traffic in April 1912 and until 1929 was the highest bridge in the world at 175 m (
-- **t03** (llm_select, 0 replans): [{"id": "maqam_echahid", "start": "09:00", "note": "Martyrs Memorial practical info: opening hours not available in open data; admission price not available in open data; outdoor monument, plan about 0.75 hours."}, {"id": "miramar", "start": "10:15", "note": "Miramar practical info: opening hours no
+- **t01** (llm_select, 0 replans): [{"id": "imedghassen", "start": "09:00", "note": "Madghacen practical info: opening hours not available in open data; admission price not available in open data; outdoor archaeological site, plan about 2.5 hours."}, {"id": "cascade_inoughissen", "start": "13:15", "note": "Cascade Inoughissen practic
+- **t02** (llm_select, 0 replans): [{"id": "monument_morts_constantine", "start": "09:00", "note": "Monument aux morts de Constantine visitor rating: 5/5 from 10 DuksMaps reviews."}, {"id": "cirta_museum", "start": "10:00", "note": "Cirta National Museum practical info: opening hours Su-Th 08:30-16:30; Fr 10:00-12:00, 14:00-20:00; Sa
+- **t03** (llm_select, 0 replans): [{"id": "bardo_museum", "start": "09:00", "note": "Bardo National Museum practical info: opening hours Mo-Sa 09:00-17:00 (OpenStreetMap); admission price not available in open data; indoor museum, plan about 1.5 hours."}, {"id": "museum_moudjahid", "start": "10:45", "note": ""}, {"id": "port_sidi_fr
 
 ## Example failures
-- plain_llm **t01** (plain_llm, 0 replans): Day 1: Timgad (timgad) planned 08:00-10:30 but open 09:00 - 17:00. / Day 1: lambaesis starts at 10:00 but you can only arrive at 11:08 after timgad. / Day 2: ghoufi_balconies starts at 11:00 but you can only arrive at 14:01 after imedghassen. / Day 2: batna_chakhchoukha starts at 14:00 but you can only arrive at 15:50 after ghoufi_balconies. / Day 2: tasrift starts at 16:00 but you can only arrive at 17:49 after batna_chakhchoukha. / Day 2: el_gasaa starts at 17:00 but you can only arrive at 20:42 after tasrift. / Day 2: condorsi starts at 18:00 but you can only arrive at 19:55 after el_gasaa. / Day 2: parc_national_belezma starts at 09:00 but you can only arrive at 20:52 after condorsi. / Day 2: hammam_el_sokhna starts at 15:00 but you can only arrive at 15:32 after grotte_ifri_nsala. / Day 2: ['ghoufi_balconies', 'tasrift', 'hammam_el_sokhna'] are more than 60 km from imedghassen; keep one area per day. / Day 2: 20.8 h of visits + 12.0 h of travel exceeds 10 h; remove a stop.
-- plain_llm **t02** (plain_llm, 0 replans): Day 3: imedghassen starts at 12:00 but you can only arrive at 13:40 after souika_constantine. / Day 3: djemila starts at 14:00 but you can only arrive at 17:31 after imedghassen. / Day 3: foret_chettaba starts at 16:00 but you can only arrive at 18:33 after djemila. / Day 3: parc_djbel_el_ouahch starts at 17:00 but you can only arrive at 19:11 after foret_chettaba. / Day 3: oued_el_rumel starts at 21:00 but you can only arrive at 21:23 after draa_naga. / Day 3: pont_mellah_slimane starts at 08:00 but you can only arrive at 23:02 after oued_el_rumel. / Day 3: ['imedghassen', 'djemila'] are more than 60 km from monument_morts_constantine; keep one area per day. / Day 3: 15.8 h of visits + 8.9 h of travel exceeds 10 h; remove a stop.
-- plain_llm **t03** (plain_llm, 0 replans): Day 3: bardo_museum starts at 10:00 but you can only arrive at 10:35 after museum_moudjahid. / Day 4: el_hamdania starts at 08:00 but you can only arrive at 10:27 after djamaa_el_djazair. / Day 4: ['el_hamdania'] are more than 60 km from djamaa_el_djazair; keep one area per day.
+- plain_llm **t01** (plain_llm, 0 replans): Day 1: Timgad (timgad) planned 08:00-10:30 but open 09:00 - 17:00. / Day 1: lambaesis starts at 10:00 but you can only arrive at 11:08 after timgad. / Day 2: unknown attraction id 'goufii_balconies' (use ids from the catalog). / Day 2: unknown attraction id 'canon_mchounech' (use ids from the catalog). / Day 2: unknown attraction id 'tasriff' (use ids from the catalog). / Day 2: lac_mort starts at 17:00 but you can only arrive at 18:07 after batna_chakhchoukha. / Day 2: el_kantra starts at 18:00 but you can only arrive at 20:20 after lac_mort. / Day 2: cascade_inoughissen starts at 20:00 but you can only arrive at 22:29 after el_kantra. / Day 2: el_gasaa starts at 21:00 but you can only arrive at 23:37 after cascade_inoughissen. / Day 2: condorsi starts at 22:00 but you can only arrive at 23:55 after el_gasaa. / Day 2: parc_national_belezma starts at 08:00 but you can only arrive at 24:52 after condorsi. / Day 2: parc_chilia starts at 12:00 but you can only arrive at 15:02 after grotte_ifri_nsala. / Day 2: grillades starts at 15:00 but you can only arrive at 19:04 after sommet_ras_keltoum. / Day 2: sebkha starts at 16:00 but you can only arrive at 17:27 after grillades. / Day 2: parc_d_attractions starts at 17:00 but you can only arrive at 18:51 after sebkha. / Day 2: mont_guerioune starts at 18:00 but you can only arrive at 20:50 after parc_d_attractions. / Day 2: hammam_el_sokhna starts at 19:00 but you can only arrive at 21:15 after mont_guerioune. / Day 2: ['lac_mort', 'el_kantra', 'mont_guerioune', 'hammam_el_sokhna'] are more than 60 km from imedghassen; keep one area per day. / Day 2: 34.8 h of visits + 18.3 h of travel exceeds 10 h; remove a stop.
+- plain_llm **t02** (plain_llm, 0 replans): Day 3: sebkha starts at 11:00 but you can only arrive at 11:47 after monument_morts_constantine. / Day 3: ['sebkha'] are more than 60 km from monument_morts_constantine; keep one area per day.
+- plain_llm **t03** (plain_llm, 0 replans): Day 1: ketchaoua_mosque starts at 09:30 but you can only arrive at 10:31 after casbah_algiers. / Day 3: bardo_museum starts at 10:00 but you can only arrive at 10:35 after museum_moudjahid. / Day 4: unknown attraction id 'port_sali' (use ids from the catalog).

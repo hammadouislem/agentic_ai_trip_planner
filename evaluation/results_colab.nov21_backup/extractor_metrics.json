@@ -1,0 +1,498 @@
+{
+  "rule_keywords": {
+    "overall": {
+      "json_validity": 1.0,
+      "n": 150,
+      "destination_accuracy": 1.0,
+      "destination_f1": 1.0,
+      "days_accuracy": 1.0,
+      "days_f1": 1.0,
+      "budget_dzd_accuracy": 1.0,
+      "budget_dzd_f1": 1.0,
+      "interests_accuracy": 1.0,
+      "interests_f1": 1.0,
+      "group_accuracy": 1.0,
+      "group_f1": 1.0,
+      "all_fields_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "per_language": {
+      "ar": {
+        "json_validity": 1.0,
+        "n": 37,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "darija": {
+        "json_validity": 1.0,
+        "n": 27,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "en": {
+        "json_validity": 1.0,
+        "n": 41,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "fr": {
+        "json_validity": 1.0,
+        "n": 45,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    }
+  },
+  "base": {
+    "overall": {
+      "json_validity": 1.0,
+      "n": 150,
+      "destination_accuracy": 0.5666666666666667,
+      "destination_f1": 0.5666666666666667,
+      "days_accuracy": 0.9266666666666666,
+      "days_f1": 0.9266666666666666,
+      "budget_dzd_accuracy": 1.0,
+      "budget_dzd_f1": 1.0,
+      "interests_accuracy": 0.6933333333333334,
+      "interests_f1": 0.7847682119205298,
+      "group_accuracy": 0.8266666666666667,
+      "group_f1": 0.8266666666666667,
+      "all_fields_accuracy": 0.8026666666666668,
+      "macro_f1": 0.8209536423841058
+    },
+    "per_language": {
+      "ar": {
+        "json_validity": 1.0,
+        "n": 37,
+        "destination_accuracy": 0.10810810810810811,
+        "destination_f1": 0.10810810810810811,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 0.5675675675675675,
+        "interests_f1": 0.5838509316770186,
+        "group_accuracy": 0.7567567567567568,
+        "group_f1": 0.7567567567567567,
+        "all_fields_accuracy": 0.6864864864864865,
+        "macro_f1": 0.6897431593083766
+      },
+      "darija": {
+        "json_validity": 1.0,
+        "n": 27,
+        "destination_accuracy": 0.1111111111111111,
+        "destination_f1": 0.1111111111111111,
+        "days_accuracy": 0.5925925925925926,
+        "days_f1": 0.5925925925925926,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 0.14814814814814814,
+        "interests_f1": 0.5607476635514018,
+        "group_accuracy": 0.4444444444444444,
+        "group_f1": 0.4444444444444444,
+        "all_fields_accuracy": 0.45925925925925926,
+        "macro_f1": 0.5417791623399101
+      },
+      "en": {
+        "json_validity": 1.0,
+        "n": 41,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 0.975609756097561,
+        "interests_f1": 0.9878048780487805,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 0.9951219512195122,
+        "macro_f1": 0.9975609756097562
+      },
+      "fr": {
+        "json_validity": 1.0,
+        "n": 45,
+        "destination_accuracy": 0.8222222222222222,
+        "destination_f1": 0.8222222222222222,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 0.8666666666666667,
+        "interests_f1": 0.9186046511627907,
+        "group_accuracy": 0.9555555555555556,
+        "group_f1": 0.9555555555555556,
+        "all_fields_accuracy": 0.9288888888888888,
+        "macro_f1": 0.9392764857881136
+      }
+    }
+  },
+  "lora": {
+    "overall": {
+      "json_validity": 1.0,
+      "n": 150,
+      "destination_accuracy": 1.0,
+      "destination_f1": 1.0,
+      "days_accuracy": 0.9866666666666667,
+      "days_f1": 0.9866666666666668,
+      "budget_dzd_accuracy": 1.0,
+      "budget_dzd_f1": 1.0,
+      "interests_accuracy": 1.0,
+      "interests_f1": 1.0,
+      "group_accuracy": 0.9866666666666667,
+      "group_f1": 0.9866666666666668,
+      "all_fields_accuracy": 0.9946666666666667,
+      "macro_f1": 0.9946666666666667
+    },
+    "per_language": {
+      "ar": {
+        "json_validity": 1.0,
+        "n": 37,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "darija": {
+        "json_validity": 1.0,
+        "n": 27,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 0.9259259259259259,
+        "days_f1": 0.9259259259259259,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 0.9259259259259259,
+        "group_f1": 0.9259259259259259,
+        "all_fields_accuracy": 0.9703703703703704,
+        "macro_f1": 0.9703703703703704
+      },
+      "en": {
+        "json_validity": 1.0,
+        "n": 41,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "fr": {
+        "json_validity": 1.0,
+        "n": 45,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 1.0,
+        "macro_f1": 1.0
+      }
+    }
+  },
+  "examples": [
+    {
+      "input": "stif 2 iyam, 10000 DA, m3a shabi. Nhab makla w tarikh bezzaf.",
+      "gold": {
+        "destination": "Setif",
+        "days": 2,
+        "budget_dzd": 10000,
+        "interests": [
+          "food",
+          "history"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Setif\", \"days\": 2, \"budget_dzd\": 10000, \"interests\": [\"history\", \"food\"], \"group\": \"friends\"}",
+      "base": "```json\n{\n  \"destination\": \"Stuttgart\",\n  \"days\": 2,\n  \"budget_dzd\": 10000,\n  \"interests\": [\"history\", \"culture\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Setif\", \"days\": 2, \"budget_dzd\": 10000, \"interests\": [\"food\", \"history\"], \"group\": \"friends\"}"
+    },
+    {
+      "input": "رحلة إلى غرداية مدتها 6 أيام، الميزانية 35000 دج، مع عائلتي، مهتم بالتاريخ والثقافة.",
+      "gold": {
+        "destination": "Ghardaia",
+        "days": 6,
+        "budget_dzd": 35000,
+        "interests": [
+          "history",
+          "culture"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Ghardaia\", \"days\": 6, \"budget_dzd\": 35000, \"interests\": [\"history\", \"culture\"], \"group\": \"family\"}",
+      "base": "```json\n{\n  \"destination\": \"غرداية\",\n  \"days\": 6,\n  \"budget_dzd\": 35000,\n  \"interests\": [\"ال歴史\", \"التقاليد\"],\n  \"group\": \"العائلة\"\n}\n```",
+      "lora": "{\"destination\": \"Ghardaia\", \"days\": 6, \"budget_dzd\": 35000, \"interests\": [\"history\", \"culture\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "wahran jouj iyam, 135000 DA, m3a shabi. Nhab makla bezzaf.",
+      "gold": {
+        "destination": "Oran",
+        "days": 2,
+        "budget_dzd": 135000,
+        "interests": [
+          "food"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Oran\", \"days\": 2, \"budget_dzd\": 135000, \"interests\": [\"food\"], \"group\": \"friends\"}",
+      "base": "```json\n{\n  \"destination\": \"Wahran\",\n  \"days\": 7,\n  \"budget_dzd\": 135000,\n  \"interests\": [\"nature\", \"food\"],\n  \"group\": \"friends\"\n}\n```",
+      "lora": "{\"destination\": \"Oran\", \"days\": 2, \"budget_dzd\": 135000, \"interests\": [\"food\"], \"group\": \"friends\"}"
+    },
+    {
+      "input": "I want to visit Ghardaia for 6 days with a budget of 55000 DZD. I'm traveling with my family and I love food, architecture and history.",
+      "gold": {
+        "destination": "Ghardaia",
+        "days": 6,
+        "budget_dzd": 55000,
+        "interests": [
+          "food",
+          "architecture",
+          "history"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Ghardaia\", \"days\": 6, \"budget_dzd\": 55000, \"interests\": [\"history\", \"architecture\", \"food\"], \"group\": \"family\"}",
+      "base": "```json\n{\n  \"destination\": \"Ghardaia\",\n  \"days\": 6,\n  \"budget_dzd\": 55000,\n  \"interests\": [\"history\", \"architecture\", \"food\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Ghardaia\", \"days\": 6, \"budget_dzd\": 55000, \"interests\": [\"food\", \"architecture\", \"history\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "tipaza 4 iyam, 100000 DA, m3a familti. Nhab thaqafa w tabi3a bezzaf.",
+      "gold": {
+        "destination": "Tipaza",
+        "days": 4,
+        "budget_dzd": 100000,
+        "interests": [
+          "culture",
+          "nature"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Tipaza\", \"days\": 4, \"budget_dzd\": 100000, \"interests\": [\"culture\", \"nature\"], \"group\": \"family\"}",
+      "base": "```json\n{\n  \"destination\": \"Tipaza\",\n  \"days\": 4,\n  \"budget_dzd\": 100000,\n  \"interests\": [\"history\", \"culture\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Tipaza\", \"days\": 4, \"budget_dzd\": 100000, \"interests\": [\"culture\", \"nature\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "Planning a 1-day trip to Setif with friends. Budget around 95000 DA. Interested in food, history and architecture.",
+      "gold": {
+        "destination": "Setif",
+        "days": 1,
+        "budget_dzd": 95000,
+        "interests": [
+          "food",
+          "history",
+          "architecture"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Setif\", \"days\": 1, \"budget_dzd\": 95000, \"interests\": [\"history\", \"architecture\", \"food\"], \"group\": \"friends\"}",
+      "base": "```json\n{\n  \"destination\": \"Setif\",\n  \"days\": 1,\n  \"budget_dzd\": 95000,\n  \"interests\": [\"history\", \"culture\", \"nature\", \"architecture\", \"food\"],\n  \"group\": \"friends\"\n}\n```",
+      "lora": "{\"destination\": \"Setif\", \"days\": 1, \"budget_dzd\": 95000, \"interests\": [\"food\", \"history\", \"architecture\"], \"group\": \"friends\"}"
+    },
+    {
+      "input": "Can you plan two days in Constantine? I travel alone, budget 115000 dinars, I like food, nature and history.",
+      "gold": {
+        "destination": "Constantine",
+        "days": 2,
+        "budget_dzd": 115000,
+        "interests": [
+          "food",
+          "nature",
+          "history"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Constantine\", \"days\": 2, \"budget_dzd\": 115000, \"interests\": [\"history\", \"nature\", \"food\"], \"group\": \"solo\"}",
+      "base": "```json\n{\n  \"destination\": \"Constantine\",\n  \"days\": 2,\n  \"budget_dzd\": 115000,\n  \"interests\": [\"history\", \"nature\", \"food\"],\n  \"group\": \"solo\"\n}\n```",
+      "lora": "{\"destination\": \"Constantine\", \"days\": 2, \"budget_dzd\": 115000, \"interests\": [\"food\", \"nature\", \"history\"], \"group\": \"solo\"}"
+    },
+    {
+      "input": "Je voudrais visiter Batna pendant 5 jours avec un budget de 85 000 DA. Je voyage seul et j'aime la nature.",
+      "gold": {
+        "destination": "Batna",
+        "days": 5,
+        "budget_dzd": 85000,
+        "interests": [
+          "nature"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Batna\", \"days\": 5, \"budget_dzd\": 85000, \"interests\": [\"nature\"], \"group\": \"solo\"}",
+      "base": "```json\n{\n  \"destination\": \"Batna\",\n  \"days\": 5,\n  \"budget_dzd\": 85000,\n  \"interests\": [\"nature\"],\n  \"group\": \"solo\"\n}\n```",
+      "lora": "{\"destination\": \"Batna\", \"days\": 5, \"budget_dzd\": 85000, \"interests\": [\"nature\"], \"group\": \"solo\"}"
+    },
+    {
+      "input": "qsentina 3 iyam, 100000 DA, m3a shabi. Nhab tarikh, tabi3a w thaqafa bezzaf.",
+      "gold": {
+        "destination": "Constantine",
+        "days": 3,
+        "budget_dzd": 100000,
+        "interests": [
+          "history",
+          "nature",
+          "culture"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Constantine\", \"days\": 3, \"budget_dzd\": 100000, \"interests\": [\"history\", \"culture\", \"nature\"], \"group\": \"friends\"}",
+      "base": "```json\n{\n  \"destination\": \"Santiago\",\n  \"days\": 3,\n  \"budget_dzd\": 100000,\n  \"interests\": [\"history\", \"culture\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Constantine\", \"days\": 3, \"budget_dzd\": 100000, \"interests\": [\"history\", \"nature\", \"culture\"], \"group\": \"friends\"}"
+    },
+    {
+      "input": "أريد زيارة باتنة لمدة 4 أيام بميزانية 75000 دينار. سأسافر مع عائلتي وأحب الأكل, العمارة والتاريخ.",
+      "gold": {
+        "destination": "Batna",
+        "days": 4,
+        "budget_dzd": 75000,
+        "interests": [
+          "food",
+          "architecture",
+          "history"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Batna\", \"days\": 4, \"budget_dzd\": 75000, \"interests\": [\"history\", \"architecture\", \"food\"], \"group\": \"family\"}",
+      "base": "```json\n{\n  \"destination\": \"Batan\",\n  \"days\": 4,\n  \"budget_dzd\": 75000,\n  \"interests\": [\"history\", \"culture\", \"nature\", \"architecture\", \"food\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Batna\", \"days\": 4, \"budget_dzd\": 75000, \"interests\": [\"food\", \"architecture\", \"history\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "I want to visit Constantine for three days with a budget of 80000 DZD. I'm traveling as a couple and I love food and nature.",
+      "gold": {
+        "destination": "Constantine",
+        "days": 3,
+        "budget_dzd": 80000,
+        "interests": [
+          "food",
+          "nature"
+        ],
+        "group": "couple"
+      },
+      "rule_keywords": "{\"destination\": \"Constantine\", \"days\": 3, \"budget_dzd\": 80000, \"interests\": [\"nature\", \"food\"], \"group\": \"couple\"}",
+      "base": "```json\n{\n  \"destination\": \"Constantine\",\n  \"days\": 3,\n  \"budget_dzd\": 80000,\n  \"interests\": [\"food\", \"nature\"],\n  \"group\": \"couple\"\n}\n```",
+      "lora": "{\"destination\": \"Constantine\", \"days\": 3, \"budget_dzd\": 80000, \"interests\": [\"food\", \"nature\"], \"group\": \"couple\"}"
+    },
+    {
+      "input": "Planning a 2-day trip to Djanet with my family. Budget around 75000 DA. Interested in culture.",
+      "gold": {
+        "destination": "Djanet",
+        "days": 2,
+        "budget_dzd": 75000,
+        "interests": [
+          "culture"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Djanet\", \"days\": 2, \"budget_dzd\": 75000, \"interests\": [\"culture\"], \"group\": \"family\"}",
+      "base": "```json\n{\n  \"destination\": \"Djanet\",\n  \"days\": 2,\n  \"budget_dzd\": 75000,\n  \"interests\": [\"culture\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Djanet\", \"days\": 2, \"budget_dzd\": 75000, \"interests\": [\"culture\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "Proposez-moi un séjour de trois jours à Djanet. Budget : 50000 dinars. Je pars en famille, j'adore la nature et la gastronomie.",
+      "gold": {
+        "destination": "Djanet",
+        "days": 3,
+        "budget_dzd": 50000,
+        "interests": [
+          "nature",
+          "food"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Djanet\", \"days\": 3, \"budget_dzd\": 50000, \"interests\": [\"nature\", \"food\"], \"group\": \"family\"}",
+      "base": "```json\n{\n  \"destination\": \"Djanet\",\n  \"days\": 3,\n  \"budget_dzd\": 50000,\n  \"interests\": [\"nature\", \"food\"],\n  \"group\": \"family\"\n}\n```",
+      "lora": "{\"destination\": \"Djanet\", \"days\": 3, \"budget_dzd\": 50000, \"interests\": [\"nature\", \"food\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "Voyage de une journée à Constantine, en couple, budget 10000 DZD. On s'intéresse à la culture, l'histoire et l'architecture.",
+      "gold": {
+        "destination": "Constantine",
+        "days": 1,
+        "budget_dzd": 10000,
+        "interests": [
+          "culture",
+          "history",
+          "architecture"
+        ],
+        "group": "couple"
+      },
+      "rule_keywords": "{\"destination\": \"Constantine\", \"days\": 1, \"budget_dzd\": 10000, \"interests\": [\"history\", \"culture\", \"architecture\"], \"group\": \"couple\"}",
+      "base": "```json\n{\n  \"destination\": \"Constantine\",\n  \"days\": 1,\n  \"budget_dzd\": 10000,\n  \"interests\": [\"culture\", \"history\", \"architecture\"],\n  \"group\": \"couple\"\n}\n```",
+      "lora": "{\"destination\": \"Constantine\", \"days\": 1, \"budget_dzd\": 10000, \"interests\": [\"culture\", \"history\", \"architecture\"], \"group\": \"couple\"}"
+    },
+    {
+      "input": "Proposez-moi un séjour de 3 jours à Tlemcen. Budget : 95000 dinars. Je pars entre amis, j'adore l'architecture.",
+      "gold": {
+        "destination": "Tlemcen",
+        "days": 3,
+        "budget_dzd": 95000,
+        "interests": [
+          "architecture"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Tlemcen\", \"days\": 3, \"budget_dzd\": 95000, \"interests\": [\"architecture\"], \"group\": \"friends\"}",
+      "base": "```json\n{\n  \"destination\": \"Tlemcen\",\n  \"days\": 3,\n  \"budget_dzd\": 95000,\n  \"interests\": [\"architecture\"],\n  \"group\": \"friends\"\n}\n```",
+      "lora": "{\"destination\": \"Tlemcen\", \"days\": 3, \"budget_dzd\": 95000, \"interests\": [\"architecture\"], \"group\": \"friends\"}"
+    }
+  ]
+}

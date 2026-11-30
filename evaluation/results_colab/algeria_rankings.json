@@ -5,64 +5,64 @@
         "Botanical Garden of Hamma",
         "Algiers",
         "nature",
-        3.215
-      ],
-      [
-        "Ouelbane",
-        "Setif",
-        "culture",
-        2.321
-      ],
-      [
-        "Lac Sidi Ammar",
-        "Tipaza",
-        "culture",
-        1.68
-      ],
-      [
-        "Lidou",
-        "Algiers",
-        "culture",
-        1.416
-      ],
-      [
-        "Martyrs Memorial",
-        "Algiers",
-        "history",
-        1.357
-      ],
-      [
-        "Ain Turk",
-        "Oran",
-        "nature",
-        1.328
+        3.384
       ],
       [
         "Pont Mellah Slimane",
         "Constantine",
         "history",
-        1.299
+        1.903
+      ],
+      [
+        "Village Djebla",
+        "Bejaia",
+        "culture",
+        1.684
+      ],
+      [
+        "Foret El Ma Lbared",
+        "Jijel",
+        "nature",
+        1.591
+      ],
+      [
+        "Ruines Phinicien",
+        "Souk Ahras",
+        "history",
+        1.542
+      ],
+      [
+        "Martyrs Memorial",
+        "Algiers",
+        "history",
+        1.522
+      ],
+      [
+        "Djbel El Melh",
+        "Djelfa",
+        "nature",
+        1.457
+      ],
+      [
+        "Hammam Ksana",
+        "Bouira",
+        "nature",
+        1.393
       ],
       [
         "Royal Mausoleum of Mauretania",
         "Tipaza",
         "history",
-        1.239
+        1.349
       ],
       [
-        "Archaeological Museum of Djmila",
-        "Setif",
-        "culture",
-        1.097
-      ],
-      [
-        "Foret Bouharoune",
-        "Tipaza",
-        "culture",
-        1.096
+        "Ank Ledjmel",
+        "Blida",
+        "nature",
+        1.32
       ]
     ],
-    "category_precision@10": 0.3
+    "category_precision@10": 0.4
   },
   "foodie couple": {
     "top10": [
@@ -70,129 +70,129 @@
         "Martyrs Memorial",
         "Algiers",
         "history",
-        3.301
+        3.128
       ],
       [
-        "Santa Cruz chapel",
-        "Oran",
-        "history",
-        3.148
+        "Tonga",
+        "El Tarf",
+        "nature",
+        2.924
       ],
       [
-        "Mansourah Mosque",
-        "Tlemcen",
-        "history",
-        3.071
+        "Hammam Melouen",
+        "Blida",
+        "nature",
+        2.903
       ],
       [
         "Gueltet  Lahmam",
         "Tlemcen",
         "nature",
-        3.037
+        2.75
       ],
       [
-        "Parc National Belezma",
-        "Batna",
-        "nature",
-        2.885
-      ],
-      [
-        "Pont Sidi M'Cid",
-        "Constantine",
-        "architecture",
-        2.863
-      ],
-      [
-        "Monument aux morts de Constantine",
-        "Constantine",
+        "Tombeau Masinissa",
+        "Bouira",
         "history",
-        2.551
+        2.547
+      ],
+      [
+        "Sidi Ouadah",
+        "Tiaret",
+        "nature",
+        2.482
+      ],
+      [
+        "Royal Mausoleum of Mauretania",
+        "Tipaza",
+        "history",
+        2.398
+      ],
+      [
+        "Hotel Tikejda",
+        "Bouira",
+        "nature",
+        2.377
       ],
       [
         "Oasis Ihrir",
         "Djanet",
         "nature",
-        2.38
+        2.319
       ],
       [
-        "Hassan Pasha Mosque",
+        "Santa Cruz chapel",
         "Oran",
-        "architecture",
-        2.333
-      ],
-      [
-        "Bardo National Museum",
-        "Algiers",
-        "culture",
-        2.221
+        "history",
+        2.25
       ]
     ],
-    "category_precision@10": 0.1
+    "category_precision@10": 0.0
   },
   "nature, high budget": {
     "top10": [
       [
-        "Cirta National Museum",
-        "Constantine",
+        "Les Aiguades",
+        "Bejaia",
+        "nature",
+        4.166
+      ],
+      [
+        "Cascade Karimia",
+        "Chlef",
+        "nature",
+        4.067
+      ],
+      [
+        "Mozankouk",
+        "Jijel",
+        "nature",
+        3.925
+      ],
+      [
+        "Moucharchour",
+        "Bejaia",
+        "nature",
+        3.715
+      ],
+      [
+        "Boulvard Chapuis",
+        "Annaba",
         "culture",
-        3.263
+        3.702
       ],
       [
-        "Chenoua",
-        "Tipaza",
+        "Tamda Ouchbali",
+        "Tizi Ouzou",
         "nature",
-        3.138
+        3.434
       ],
       [
-        "Tadrart Rouge",
-        "Djanet",
-        "nature",
-        3.024
+        "Kseur Ain Madi",
+        "Laghouat",
+        "culture",
+        3.421
       ],
       [
-        "Sebkha",
-        "Oran",
+        "El Guelta Zargua",
+        "Blida",
         "nature",
-        2.935
+        3.412
       ],
       [
-        "Barbadjani",
-        "Tlemcen",
+        "El Guelta Zargua",
+        "Guelma",
         "nature",
-        2.888
+        3.38
       ],
       [
-        "Bouchaoui",
-        "Algiers",
+        "Ain Sedma",
+        "Skikda",
         "nature",
-        2.743
-      ],
-      [
-        "Chargeur",
-        "Tipaza",
-        "nature",
-        2.621
-      ],
-      [
-        "Ain Turk",
-        "Oran",
-        "nature",
-        2.557
-      ],
-      [
-        "Zerara",
-        "Ghardaia",
-        "nature",
-        2.536
-      ],
-      [
-        "Sifar",
-        "Djanet",
-        "nature",
-        2.509
+        3.367
       ]
     ],
-    "category_precision@10": 0.9
+    "category_precision@10": 0.8
   },
   "architecture, low budget": {
     "top10": [
