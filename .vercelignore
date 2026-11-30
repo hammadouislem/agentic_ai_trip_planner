@@ -1,0 +1,18 @@
+# Keep the function bundle small: Vercel would otherwise install the heavy root requirements.txt.
+/requirements.txt
+.venv
+.env
+**/__pycache__
+**/node_modules
+web/dist
+colab
+graphify-out
+tests
+data/raw
+data/splits
+data/chroma_db
+data/legacy_handwritten
+evaluation/results
+training/*.pth
+training/*.npy
+training/lora_extractor*

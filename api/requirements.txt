@@ -1,0 +1,6 @@
+# Slim runtime for the Vercel function (see api/index.py); the full stack is in the root requirements.txt.
+fastapi>=0.115
+langgraph>=0.2
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
