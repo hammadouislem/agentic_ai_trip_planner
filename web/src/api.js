@@ -16,4 +16,8 @@ async function post(path, body) {
 
 export const planTrip = (payload) => post('/api/plan', payload)
 export const replanTrip = (payload) => post('/api/replan', payload)
-export const health = () => fetch('/api/health').then((r) => (r.ok ? r.json() : null)).catch(() => null)
+export const getResults = () => fetch('/api/results').then((r) => {
+  if (!r.ok) throw new Error(`Could not load the evaluation results (${r.status})`)
+  return r.json()
+})
+export const health =() => fetch('/api/health').then((r) => (r.ok ? r.json() : null)).catch(() => null)

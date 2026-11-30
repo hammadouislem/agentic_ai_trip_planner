@@ -1,0 +1,306 @@
+{
+  "rule_keywords": {
+    "overall": {
+      "json_validity": 1.0,
+      "n": 60,
+      "destination_accuracy": 0.9,
+      "destination_f1": 0.9444444444444444,
+      "days_accuracy": 0.9,
+      "days_f1": 0.9245283018867925,
+      "budget_dzd_accuracy": 0.8,
+      "budget_dzd_f1": 0.853932584269663,
+      "interests_accuracy": 0.7166666666666667,
+      "interests_f1": 0.8732394366197184,
+      "group_accuracy": 0.8,
+      "group_f1": 0.8686868686868686,
+      "all_fields_accuracy": 0.8233333333333335,
+      "macro_f1": 0.8929663271814974
+    },
+    "per_language": {
+      "ar": {
+        "json_validity": 1.0,
+        "n": 10,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 0.8,
+        "days_f1": 0.823529411764706,
+        "budget_dzd_accuracy": 0.6,
+        "budget_dzd_f1": 0.6,
+        "interests_accuracy": 0.5,
+        "interests_f1": 0.761904761904762,
+        "group_accuracy": 0.9,
+        "group_f1": 0.9333333333333333,
+        "all_fields_accuracy": 0.76,
+        "macro_f1": 0.8237535014005604
+      },
+      "darija": {
+        "json_validity": 1.0,
+        "n": 9,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 0.4444444444444444,
+        "budget_dzd_f1": 0.4444444444444445,
+        "interests_accuracy": 0.6666666666666666,
+        "interests_f1": 0.8,
+        "group_accuracy": 1.0,
+        "group_f1": 1.0,
+        "all_fields_accuracy": 0.8222222222222222,
+        "macro_f1": 0.8488888888888889
+      },
+      "en": {
+        "json_validity": 1.0,
+        "n": 24,
+        "destination_accuracy": 0.8333333333333334,
+        "destination_f1": 0.9,
+        "days_accuracy": 0.875,
+        "days_f1": 0.9047619047619048,
+        "budget_dzd_accuracy": 0.9166666666666666,
+        "budget_dzd_f1": 0.9302325581395349,
+        "interests_accuracy": 0.875,
+        "interests_f1": 0.9538461538461539,
+        "group_accuracy": 0.7083333333333334,
+        "group_f1": 0.8205128205128205,
+        "all_fields_accuracy": 0.8416666666666666,
+        "macro_f1": 0.9018706874520829
+      },
+      "fr": {
+        "json_validity": 1.0,
+        "n": 13,
+        "destination_accuracy": 0.8461538461538461,
+        "destination_f1": 0.9090909090909091,
+        "days_accuracy": 0.9230769230769231,
+        "days_f1": 0.9565217391304348,
+        "budget_dzd_accuracy": 0.9230769230769231,
+        "budget_dzd_f1": 0.9473684210526316,
+        "interests_accuracy": 0.5384615384615384,
+        "interests_f1": 0.7272727272727273,
+        "group_accuracy": 0.7692307692307693,
+        "group_f1": 0.8421052631578948,
+        "all_fields_accuracy": 0.8,
+        "macro_f1": 0.8764718119409196
+      },
+      "mixed": {
+        "json_validity": 1.0,
+        "n": 4,
+        "destination_accuracy": 1.0,
+        "destination_f1": 1.0,
+        "days_accuracy": 1.0,
+        "days_f1": 1.0,
+        "budget_dzd_accuracy": 1.0,
+        "budget_dzd_f1": 1.0,
+        "interests_accuracy": 1.0,
+        "interests_f1": 1.0,
+        "group_accuracy": 0.75,
+        "group_f1": 0.75,
+        "all_fields_accuracy": 0.95,
+        "macro_f1": 0.95
+      }
+    }
+  },
+  "examples": [
+    {
+      "input": "hey! me and my wife want to see Oran, maybe 4 days? we've got like 50k dinars. we like the beach and eating good seafood",
+      "gold": {
+        "destination": "Oran",
+        "days": 4,
+        "budget_dzd": 50000,
+        "interests": [
+          "nature",
+          "food"
+        ],
+        "group": "couple"
+      },
+      "rule_keywords": "{\"destination\": \"Oran\", \"days\": 4, \"budget_dzd\": 50000, \"interests\": [\"nature\", \"food\"], \"group\": \"couple\"}"
+    },
+    {
+      "input": "Need a weekend in Tlemcen, solo traveller, around 20,000 DA, into old mosques and Andalusian architecture",
+      "gold": {
+        "destination": "Tlemcen",
+        "days": 2,
+        "budget_dzd": 20000,
+        "interests": [
+          "architecture"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Tlemcen\", \"days\": 7, \"budget_dzd\": 20000, \"interests\": [\"architecture\"], \"group\": \"solo\"}"
+    },
+    {
+      "input": "Going to Constantine with my parents and my two little brothers for five days. Budget is tight, 35000 DZD total. Bridges and history please.",
+      "gold": {
+        "destination": "Constantine",
+        "days": 5,
+        "budget_dzd": 35000,
+        "interests": [
+          "architecture",
+          "history"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Constantine\", \"days\": null, \"budget_dzd\": 35000, \"interests\": [\"history\", \"architecture\"], \"group\": null}"
+    },
+    {
+      "input": "3 of us (friends) heading to Djanet for a week to do desert treks, budget 120 000 DA",
+      "gold": {
+        "destination": "Djanet",
+        "days": 7,
+        "budget_dzd": 120000,
+        "interests": [
+          "nature"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Djanet\", \"days\": 7, \"budget_dzd\": 120000, \"interests\": [\"nature\"], \"group\": \"friends\"}"
+    },
+    {
+      "input": "Plan something for Algiers. I don't know how long yet. I love museums.",
+      "gold": {
+        "destination": "Algiers",
+        "days": null,
+        "budget_dzd": null,
+        "interests": [
+          "culture"
+        ],
+        "group": null
+      },
+      "rule_keywords": "{\"destination\": \"Algiers\", \"days\": null, \"budget_dzd\": null, \"interests\": [\"culture\"], \"group\": null}"
+    },
+    {
+      "input": "Can you make me a 2 day plan for Batna? Roman ruins!! I'm alone, 15000 da",
+      "gold": {
+        "destination": "Batna",
+        "days": 2,
+        "budget_dzd": 15000,
+        "interests": [
+          "history"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Batna\", \"days\": 2, \"budget_dzd\": 15000, \"interests\": [\"history\"], \"group\": \"solo\"}"
+    },
+    {
+      "input": "Setif, one day, just me, cheap as possible (5000 DA), I want to taste local food",
+      "gold": {
+        "destination": "Setif",
+        "days": 1,
+        "budget_dzd": 5000,
+        "interests": [
+          "food"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Setif\", \"days\": 1, \"budget_dzd\": 5000, \"interests\": [\"food\"], \"group\": null}"
+    },
+    {
+      "input": "Tipaza with the kids, 3 days, we have 60000 dinars, the Roman ruins and the beach",
+      "gold": {
+        "destination": "Tipaza",
+        "days": 3,
+        "budget_dzd": 60000,
+        "interests": [
+          "history",
+          "nature"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Tipaza\", \"days\": 3, \"budget_dzd\": 60000, \"interests\": [\"history\", \"nature\"], \"group\": null}"
+    },
+    {
+      "input": "Honeymoon in Ghardaia, ten days, 200k DZD, we love traditional architecture and culture",
+      "gold": {
+        "destination": "Ghardaia",
+        "days": 10,
+        "budget_dzd": 200000,
+        "interests": [
+          "architecture",
+          "culture"
+        ],
+        "group": "couple"
+      },
+      "rule_keywords": "{\"destination\": \"Ghardaia\", \"days\": null, \"budget_dzd\": 200000, \"interests\": [\"culture\", \"architecture\"], \"group\": null}"
+    },
+    {
+      "input": "Oran for 3 days with my buddies, 45000 DA, we want to eat street food and see the Santa Cruz fort and its history",
+      "gold": {
+        "destination": "Oran",
+        "days": 3,
+        "budget_dzd": 45000,
+        "interests": [
+          "food",
+          "history"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Oran\", \"days\": 3, \"budget_dzd\": 45000, \"interests\": [\"history\", \"food\"], \"group\": null}"
+    },
+    {
+      "input": "Salut, on part à Alger ma femme et moi pour 6 jours, on a 80 000 DA, on adore les musées et la bonne bouffe",
+      "gold": {
+        "destination": "Algiers",
+        "days": 6,
+        "budget_dzd": 80000,
+        "interests": [
+          "culture",
+          "food"
+        ],
+        "group": "couple"
+      },
+      "rule_keywords": "{\"destination\": \"Algiers\", \"days\": 6, \"budget_dzd\": 80000, \"interests\": [\"culture\"], \"group\": null}"
+    },
+    {
+      "input": "Séjour en solo à Constantine, une semaine, budget 40k, je m'intéresse surtout à l'histoire",
+      "gold": {
+        "destination": "Constantine",
+        "days": 7,
+        "budget_dzd": 40000,
+        "interests": [
+          "history"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Constantine\", \"days\": 7, \"budget_dzd\": 40000, \"interests\": [\"history\"], \"group\": \"solo\"}"
+    },
+    {
+      "input": "Nous sommes une famille de 5, 4 jours à Tlemcen, environ 70 000 dinars, nature et monuments historiques",
+      "gold": {
+        "destination": "Tlemcen",
+        "days": 4,
+        "budget_dzd": 70000,
+        "interests": [
+          "nature",
+          "history"
+        ],
+        "group": "family"
+      },
+      "rule_keywords": "{\"destination\": \"Tlemcen\", \"days\": 4, \"budget_dzd\": 70000, \"interests\": [\"history\", \"nature\"], \"group\": \"family\"}"
+    },
+    {
+      "input": "Week-end à Tipaza entre potes, petit budget de 12 000 DA, plage et soleil",
+      "gold": {
+        "destination": "Tipaza",
+        "days": 2,
+        "budget_dzd": 12000,
+        "interests": [
+          "nature"
+        ],
+        "group": "friends"
+      },
+      "rule_keywords": "{\"destination\": \"Tipaza\", \"days\": 2, \"budget_dzd\": 12000, \"interests\": [\"nature\"], \"group\": null}"
+    },
+    {
+      "input": "Je cherche un circuit à Batna, durée trois jours, budget 25.000 DA, je voyage seule, j'aime les sites archéologiques",
+      "gold": {
+        "destination": "Batna",
+        "days": 3,
+        "budget_dzd": 25000,
+        "interests": [
+          "history"
+        ],
+        "group": "solo"
+      },
+      "rule_keywords": "{\"destination\": \"Batna\", \"days\": 3, \"budget_dzd\": 25000, \"interests\": [], \"group\": \"solo\"}"
+    }
+  ]
+}

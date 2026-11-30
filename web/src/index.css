@@ -143,3 +143,28 @@ textarea:focus, input:focus { outline: 2px solid var(--green); outline-offset: 1
 table { border-collapse: collapse; width: 100%; font-size: 13px; }
 th, td { text-align: left; padding: 6px 8px; border-top: 1px solid var(--line); vertical-align: top; }
 th { color: var(--muted); font-weight: 600; }
+
+/* page switch in the top bar */
+.views { display: flex; gap: 4px; background: rgb(255 255 255 / 0.08); padding: 4px; border-radius: 999px; }
+.view { background: none; border: 0; color: #c9d8cf; padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: 14px; }
+.view.active { background: #fff; color: #063224; }
+.view:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.layout.single { grid-template-columns: 1fr; max-width: 1200px; }
+
+/* evaluation page */
+.run-info { margin: 0; }
+table.num td:not(:first-child), table.num th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.hl td { background: var(--green-soft); font-weight: 600; }
+.ci { color: var(--muted); font-weight: 400; }
+.hbars { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.hbars li { display: grid; grid-template-columns: minmax(120px, 42%) 1fr auto; align-items: center; gap: 10px; font-size: 13px; padding: 2px 0; }
+.hbars li:hover { background: var(--sand); border-radius: 6px; }
+.hb-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hb-track { height: 10px; background: var(--sand2); border-radius: 0 4px 4px 0; overflow: hidden; }
+.hb-track i { display: block; height: 100%; background: var(--green); opacity: 0.55; border-radius: 0 4px 4px 0; }
+.hb-track i.hl { opacity: 1; }
+.hb-track i.ref { background: var(--muted); opacity: 0.45; }
+.hb-value { font-variant-numeric: tabular-nums; text-align: right; min-width: 52px; }
+.hb-value small { color: var(--muted); }
+.limits ul { margin: 0; padding-left: 20px; } .limits li { margin: 4px 0; }
+@media (max-width: 700px) { .kpis { grid-template-columns: repeat(2, 1fr); } .views { order: 3; width: 100%; } }

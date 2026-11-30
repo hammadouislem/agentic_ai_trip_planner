@@ -5,7 +5,9 @@ The React build in web/dist is served at "/" when it exists, so one port (and on
 """
 from __future__ import annotations
 
+import csv
 import datetime as dt
+import json
 from pathlib import Path
 from typing import Any
 
@@ -22,6 +24,10 @@ from agent.validator import plan_cost, unverified, validate
 from config import LLM_BACKEND, PLANNER_MODE
 
 WEB_DIST = Path(__file__).resolve().parents[1] / "web" / "dist"
+# GPU results imported from the Colab run (Qwen + LoRA on a T4). The local evaluation/results folder only holds
+# CPU runs with LLM_BACKEND=rule, so the Evaluation page reads the Colab copy first.
+RESULT_DIRS = [Path(__file__).resolve().parents[1] / "evaluation" / "results_colab",
+               Path(__file__).resolve().parents[1] / "evaluation" / "results"]
 
 app = FastAPI(title="Algeria trip planner API", version="1.0")
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173"], allow_methods=["*"], allow_headers=["*"])
@@ -133,6 +139,64 @@ def replan_trip(req: ReplanRequest) -> dict[str, Any]:
     prefs = {**req.prefs, "budget_dzd": ev["budget"]} if ev.get("type") == "budget" and ev.get("budget") else req.prefs
     return {"plan": new_plan, "days": _days(new_plan), "changes": changes, "event": ev,
             "errors": validate(new_plan, prefs), "cost_dzd": plan_cost(new_plan, prefs["group"])}
+
+
+def _results_dir() -> Path | None:
+    """First results folder that holds a system evaluation (Colab GPU run preferred)."""
+    return next((d for d in RESULT_DIRS if (d / "system_stats.json").exists()), None)
+
+
+def _load(d: Path, name: str) -> Any:
+    """One result file as JSON, or None when that step was not run."""
+    p = d / name
+    if not p.exists():
+        return None
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
+def _summary_rows(d: Path) -> list[dict[str, Any]]:
+    """system_summary.csv as a list of dicts with numbers parsed (empty cells -> None)."""
+    p = d / "system_summary.csv"
+    if not p.exists():
+        return []
+    with p.open(encoding="utf-8") as f:
+        return [{k: (v if k == "system" else (float(v) if v not in ("", "nan") else None)) for k, v in r.items()}
+                for r in csv.DictReader(f)]
+
+
+def _extractor(m: Any) -> dict[str, Any] | None:
+    """Overall and per-language scores of each extractor, without the long example list."""
+    if not m:
+        return None
+    return {name: {"overall": v["overall"], "per_language": v.get("per_language", {})}
+            for name, v in m.items() if name != "examples" and isinstance(v, dict) and "overall" in v}
+
+
+@app.get("/api/results")
+def results() -> dict[str, Any]:
+    """Offline evaluation results for the Evaluation page (system, extractor, LoRA ablation, recommender, re-plan)."""
+    d = _results_dir()
+    if d is None:
+        return {"available": False}
+    stats = _load(d, "system_stats.json") or {}
+    reco = _load(d, "reco_duksmaps_metrics.json") or {}
+    return {
+        "available": True,
+        "source": "colab_gpu" if d.name == "results_colab" else "local",
+        "meta": stats.get("meta", {}),
+        "system": {"summary": _summary_rows(d), "ci": stats.get("ci", {}), "vs_full": stats.get("vs_full_system", {})},
+        "extractor": {"split": _extractor(_load(d, "extractor_metrics.json")),
+                      "hard": _extractor(_load(d, "extractor_hard_metrics.json"))},
+        "lora_ablation": _load(d, "lora_ablation.json") or [],
+        "recommender": {"baselines": reco.get("baselines_test", {}),
+                        "two_tower": {k: {kk: vv for kk, vv in v.items() if kk != "runs"}
+                                      for k, v in reco.get("two_tower_test", {}).items()},
+                        "embed_model": reco.get("embed_model"), "users": reco.get("users"), "items": reco.get("items")},
+        "replan": (_load(d, "replan_eval.json") or {}).get("summary"),
+    }
 
 
 if WEB_DIST.exists():  # production: the built React app on the same port as the API

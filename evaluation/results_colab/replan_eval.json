@@ -1,0 +1,533 @@
+{
+  "summary": {
+    "events": 21,
+    "only_affected_day": 1.0,
+    "rule_respected": 1.0,
+    "emptied_day_rate": 0.0,
+    "mean_stops_kept_ratio": 0.9603174603174603,
+    "by_type": {
+      "rain": 10,
+      "closed": 10,
+      "budget": 1
+    }
+  },
+  "results": [
+    {
+      "id": "t01",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "No change was needed."
+      ]
+    },
+    {
+      "id": "t01",
+      "event": "imedghassen closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "imedghassen",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Madghacen",
+        "Day 1: added Timgad at 09:00"
+      ]
+    },
+    {
+      "id": "t02",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Parc Tombeau Masinissa",
+        "Day 2: added Tiddis at 12:00",
+        "Day 2: Ahmed Bey Palace moved 10:45 -> 13:30"
+      ]
+    },
+    {
+      "id": "t02",
+      "event": "sidi_mcid_bridge closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "sidi_mcid_bridge",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Pont Sidi M'Cid",
+        "Day 1: added Draa Naga at 11:15",
+        "Day 1: Monument aux morts de Constantine moved 10:00 -> 09:00",
+        "Day 1: Emir Abdelkader Mosque moved 11:00 -> 10:00"
+      ]
+    },
+    {
+      "id": "t03",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Botanical Garden of Hamma",
+        "Day 2: removed Placette Kittani",
+        "Day 2: added National Museum of Fine Arts of Algiers at 10:45",
+        "Day 2: added Ketchaoua Mosque at 12:30"
+      ]
+    },
+    {
+      "id": "t03",
+      "event": "maqam_echahid closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "maqam_echahid",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Martyrs Memorial",
+        "Day 1: added Ketchaoua Mosque at 12:15",
+        "Day 1: Miramar moved 10:15 -> 09:00",
+        "Day 1: Port De La Madrague moved 13:45 -> 13:30",
+        "Day 1: Royal Mausoleum of Mauretania moved 17:15 -> 17:00"
+      ]
+    },
+    {
+      "id": "t04",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Bibliotheque",
+        "Day 2: added Ahmed Zabana National Museum at 13:30"
+      ]
+    },
+    {
+      "id": "t04",
+      "event": "les_trois_grottes closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "les_trois_grottes",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Les Trois Grottes",
+        "Day 1: added Sebkha at 13:00",
+        "Day 1: Capo Rosso moved 13:45 -> 09:00"
+      ]
+    },
+    {
+      "id": "t05",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Oasis Ihrir",
+        "Day 2: added متحف الطاسيلي Musée Tassili at 09:00"
+      ]
+    },
+    {
+      "id": "t05",
+      "event": "tadrart_rouge closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "tadrart_rouge",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Tadrart Rouge",
+        "Day 1: added Circuit Tikoubaouine at 09:00"
+      ]
+    },
+    {
+      "id": "t06",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Dune Guerara",
+        "Day 2: added Zelfana at 09:00"
+      ]
+    },
+    {
+      "id": "t06",
+      "event": "el_atteuf_mosque closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "el_atteuf_mosque",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Mausolée Sidi Brahim",
+        "Day 1: added M'zab at 13:30",
+        "Day 1: Planétarium de Ghardaia moved 13:30 -> 16:15"
+      ]
+    },
+    {
+      "id": "t07",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Lidou",
+        "Day 2: removed Port Sidi Fredj",
+        "Day 2: added Le Romana at 12:00",
+        "Day 2: added National Museum of Fine Arts of Algiers at 15:15"
+      ]
+    },
+    {
+      "id": "t07",
+      "event": "bardo_museum closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "bardo_museum",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Bardo National Museum",
+        "Day 1: added Le Romana at 13:00",
+        "Day 1: Placette Kittani moved 10:45 -> 09:00"
+      ]
+    },
+    {
+      "id": "t08",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 0.5,
+      "changes": [
+        "Day 2: removed Ain El Fouara Fountain"
+      ]
+    },
+    {
+      "id": "t08",
+      "event": "setif_museum closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "setif_museum",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Musée Archéologique de Sétif;المتحف العمومي الوطني سطيف",
+        "Day 1: added Djemila at 12:45",
+        "Day 1: Hammam El Sokhna moved 12:00 -> 09:00",
+        "Day 1: Ouelbane moved 16:30 -> 16:00"
+      ]
+    },
+    {
+      "id": "t08",
+      "event": "budget cut to 1878 DZD",
+      "parsed": {
+        "type": "budget",
+        "day": null,
+        "site": null,
+        "budget": 1878
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 0.6666666666666666,
+      "changes": [
+        "Day 1: removed Ouelbane"
+      ]
+    },
+    {
+      "id": "t09",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Foret Bouharoune",
+        "Day 2: added Bardo National Museum at 15:15"
+      ]
+    },
+    {
+      "id": "t09",
+      "event": "mont_chenoua closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "mont_chenoua",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Chenoua",
+        "Day 1: added Chargeur at 12:15",
+        "Day 1: Lac Sidi Ammar moved 12:45 -> 09:00"
+      ]
+    },
+    {
+      "id": "t10",
+      "event": "rain on day 2",
+      "parsed": {
+        "type": "rain",
+        "day": 2,
+        "site": null,
+        "budget": null
+      },
+      "days_changed": [
+        2
+      ],
+      "allowed_days": [
+        2
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 2: removed Porsay",
+        "Day 2: added El Mechouar Palace at 09:00"
+      ]
+    },
+    {
+      "id": "t10",
+      "event": "great_mosque_tlemcen closed",
+      "parsed": {
+        "type": "closed",
+        "day": null,
+        "site": "great_mosque_tlemcen",
+        "budget": null
+      },
+      "days_changed": [
+        1
+      ],
+      "allowed_days": [
+        1
+      ],
+      "only_affected_day": true,
+      "rule_respected": true,
+      "emptied_day": false,
+      "stops_kept_ratio": 1.0,
+      "changes": [
+        "Day 1: removed Great Mosque of Tlemcen",
+        "Day 1: added Barbadjani at 14:45",
+        "Day 1: Lala Setti moved 10:00 -> 09:00",
+        "Day 1: Mansourah Mosque moved 13:15 -> 12:15"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+system,constraint_satisfied,feasible,ok_budget,ok_hours,ok_daily_time,ok_unknown_ids,interest_match,grounding,tool_call_accuracy,n_stops,empty_days,unknown_price_share,unknown_hours_share,latency_s
+full_system,1.0,1.0,1.0,1.0,1.0,1.0,0.539,0.949,1.0,5.15,0.4,1.0,0.951,6.6
+no_recommender,1.0,1.0,1.0,1.0,1.0,1.0,0.521,0.95,1.0,4.15,0.52,1.0,0.956,1.877
+no_rag,1.0,1.0,1.0,1.0,1.0,1.0,0.595,0.0,1.0,5.2,0.65,1.0,0.962,1.755
+no_validator,1.0,1.0,1.0,1.0,1.0,1.0,0.539,0.949,1.0,5.15,0.4,1.0,0.951,2.209
+plain_llm,0.0,0.0,1.0,0.15,0.4,0.7,0.468,0.536,,9.75,0.0,1.0,0.954,24.399

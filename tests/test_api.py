@@ -50,3 +50,24 @@ def test_replan_rain_changes_only_one_day(client):
 
 def test_health(client):
     assert client.get("/api/health").json()["ok"] is True
+
+
+def test_results_reads_colab_copy_first(tmp_path, monkeypatch):
+    """The Evaluation page prefers the imported GPU results and parses the summary CSV into numbers."""
+    import json
+    colab, local = tmp_path / "results_colab", tmp_path / "results"
+    for d, backend in ((colab, "hf"), (local, "rule")):
+        d.mkdir()
+        (d / "system_stats.json").write_text(json.dumps({"meta": {"llm_backend": backend}, "ci": {}, "vs_full_system": {}}))
+    (colab / "system_summary.csv").write_text("system,constraint_satisfied,tool_call_accuracy\nfull_system,1.0,1.0\nplain_llm,0.0,\n")
+    (colab / "extractor_hard_metrics.json").write_text(json.dumps({"lora": {"overall": {"macro_f1": 0.83}}, "examples": []}))
+    monkeypatch.setattr(api, "RESULT_DIRS", [colab, local])
+    body = TestClient(api.app).get("/api/results").json()
+    assert body["available"] and body["source"] == "colab_gpu" and body["meta"]["llm_backend"] == "hf"
+    assert body["system"]["summary"][1] == {"system": "plain_llm", "constraint_satisfied": 0.0, "tool_call_accuracy": None}
+    assert body["extractor"]["hard"]["lora"]["overall"]["macro_f1"] == 0.83 and body["extractor"]["split"] is None
+
+
+def test_results_unavailable_without_files(tmp_path, monkeypatch):
+    monkeypatch.setattr(api, "RESULT_DIRS", [tmp_path / "missing"])
+    assert TestClient(api.app).get("/api/results").json() == {"available": False}

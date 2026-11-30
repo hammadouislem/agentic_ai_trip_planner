@@ -1,0 +1,262 @@
+{
+  "history lover, mid budget": {
+    "top10": [
+      [
+        "Botanical Garden of Hamma",
+        "Algiers",
+        "nature",
+        3.215
+      ],
+      [
+        "Ouelbane",
+        "Setif",
+        "culture",
+        2.321
+      ],
+      [
+        "Lac Sidi Ammar",
+        "Tipaza",
+        "culture",
+        1.68
+      ],
+      [
+        "Lidou",
+        "Algiers",
+        "culture",
+        1.416
+      ],
+      [
+        "Martyrs Memorial",
+        "Algiers",
+        "history",
+        1.357
+      ],
+      [
+        "Ain Turk",
+        "Oran",
+        "nature",
+        1.328
+      ],
+      [
+        "Pont Mellah Slimane",
+        "Constantine",
+        "history",
+        1.299
+      ],
+      [
+        "Royal Mausoleum of Mauretania",
+        "Tipaza",
+        "history",
+        1.239
+      ],
+      [
+        "Archaeological Museum of Djmila",
+        "Setif",
+        "culture",
+        1.097
+      ],
+      [
+        "Foret Bouharoune",
+        "Tipaza",
+        "culture",
+        1.096
+      ]
+    ],
+    "category_precision@10": 0.3
+  },
+  "foodie couple": {
+    "top10": [
+      [
+        "Martyrs Memorial",
+        "Algiers",
+        "history",
+        3.301
+      ],
+      [
+        "Santa Cruz chapel",
+        "Oran",
+        "history",
+        3.148
+      ],
+      [
+        "Mansourah Mosque",
+        "Tlemcen",
+        "history",
+        3.071
+      ],
+      [
+        "Gueltet  Lahmam",
+        "Tlemcen",
+        "nature",
+        3.037
+      ],
+      [
+        "Parc National Belezma",
+        "Batna",
+        "nature",
+        2.885
+      ],
+      [
+        "Pont Sidi M'Cid",
+        "Constantine",
+        "architecture",
+        2.863
+      ],
+      [
+        "Monument aux morts de Constantine",
+        "Constantine",
+        "history",
+        2.551
+      ],
+      [
+        "Oasis Ihrir",
+        "Djanet",
+        "nature",
+        2.38
+      ],
+      [
+        "Hassan Pasha Mosque",
+        "Oran",
+        "architecture",
+        2.333
+      ],
+      [
+        "Bardo National Museum",
+        "Algiers",
+        "culture",
+        2.221
+      ]
+    ],
+    "category_precision@10": 0.1
+  },
+  "nature, high budget": {
+    "top10": [
+      [
+        "Cirta National Museum",
+        "Constantine",
+        "culture",
+        3.263
+      ],
+      [
+        "Chenoua",
+        "Tipaza",
+        "nature",
+        3.138
+      ],
+      [
+        "Tadrart Rouge",
+        "Djanet",
+        "nature",
+        3.024
+      ],
+      [
+        "Sebkha",
+        "Oran",
+        "nature",
+        2.935
+      ],
+      [
+        "Barbadjani",
+        "Tlemcen",
+        "nature",
+        2.888
+      ],
+      [
+        "Bouchaoui",
+        "Algiers",
+        "nature",
+        2.743
+      ],
+      [
+        "Chargeur",
+        "Tipaza",
+        "nature",
+        2.621
+      ],
+      [
+        "Ain Turk",
+        "Oran",
+        "nature",
+        2.557
+      ],
+      [
+        "Zerara",
+        "Ghardaia",
+        "nature",
+        2.536
+      ],
+      [
+        "Sifar",
+        "Djanet",
+        "nature",
+        2.509
+      ]
+    ],
+    "category_precision@10": 0.9
+  },
+  "architecture, low budget": {
+    "top10": [
+      [
+        "Monument aux morts de Constantine",
+        "Constantine",
+        "history",
+        3.326
+      ],
+      [
+        "Santa Cruz chapel",
+        "Oran",
+        "history",
+        3.107
+      ],
+      [
+        "Hassan Pasha Mosque",
+        "Oran",
+        "architecture",
+        3.077
+      ],
+      [
+        "Pont Sidi M'Cid",
+        "Constantine",
+        "architecture",
+        3.008
+      ],
+      [
+        "Emir Abdelkader Mosque",
+        "Constantine",
+        "architecture",
+        2.737
+      ],
+      [
+        "Martyrs Memorial",
+        "Algiers",
+        "history",
+        2.624
+      ],
+      [
+        "Djamaa El Djazaïr",
+        "Algiers",
+        "architecture",
+        2.503
+      ],
+      [
+        "Mosquee Ibn Badis",
+        "Oran",
+        "architecture",
+        2.402
+      ],
+      [
+        "Great Mosque of Tlemcen",
+        "Tlemcen",
+        "architecture",
+        2.348
+      ],
+      [
+        "Ain El Fouara Fountain",
+        "Setif",
+        "architecture",
+        2.289
+      ]
+    ],
+    "category_precision@10": 0.7
+  }
+}
