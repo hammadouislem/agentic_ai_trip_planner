@@ -41,8 +41,8 @@ export default function Evaluation() {
       </div>
 
       <SystemTable data={data} />
+      <ExtractorCard ex={data.extractor} />
       <div className="two-col">
-        <ExtractorCard ex={data.extractor} />
         <AblationCard rows={data.lora_ablation} />
         <RecommenderCard reco={data.recommender} />
         <ReplanCard r={data.replan} />
@@ -110,28 +110,50 @@ function SystemTable({ data }) {
 const signed = (v) => (v == null ? '—' : `${v >= 0 ? '+' : ''}${v.toFixed(3)}`)
 const pval = (p) => (p == null ? '—' : p < 0.001 ? '< 0.001' : `= ${p.toFixed(3)}`)
 
+const FIELDS = [['destination', 'Destination'], ['days', 'Days'], ['budget_dzd', 'Budget (DZD)'], ['interests', 'Interests'], ['group', 'Group']]
+const TEST_SETS = [['hard', 'Hard set (60 hand-written)'], ['split', 'Generated test split']]
+
 function ExtractorCard({ ex }) {
-  const names = Object.keys(ex.hard || ex.split || {})
+  const [test, setTest] = useState(ex.hard ? 'hard' : 'split')
+  const sys = ex[test] || {}
+  const names = Object.keys(sys)
   if (!names.length) return null
+  const n = sys[names[0]].overall.n
+  const cell = (name, key, fmt = f3) => fmt(sys[name].overall[key])
   return (
     <div className="card">
-      <h3>Preference extractor</h3>
+      <div className="card-head">
+        <h3>Preference extractor · accuracy and F1 per field</h3>
+        <div className="seg" role="group" aria-label="Test set">
+          {TEST_SETS.filter(([k]) => ex[k]).map(([k, l]) => (
+            <button key={k} className={test === k ? 'active' : ''} aria-pressed={test === k} onClick={() => setTest(k)}>{l}</button>
+          ))}
+        </div>
+      </div>
       <div className="table-wrap">
         <table className="num">
-          <thead><tr><th>Extractor</th><th>Generated split</th><th>Hard set</th><th>Valid JSON</th><th>Interests F1</th></tr></thead>
-          <tbody>{names.map((n) => (
-            <tr key={n} className={n === 'lora' ? 'hl' : ''}>
-              <td>{EXTRACTOR_LABEL[n] || n}</td>
-              <td>{f3(ex.split?.[n]?.overall.macro_f1)}</td>
-              <td>{f3(ex.hard?.[n]?.overall.macro_f1)}</td>
-              <td>{pct(ex.hard?.[n]?.overall.json_validity)}</td>
-              <td>{f3(ex.hard?.[n]?.overall.interests_f1)}</td>
-            </tr>
-          ))}</tbody>
+          <thead>
+            <tr><th rowSpan={2}>Field</th>{names.map((s) => <th key={s} colSpan={2} className={`grp ${s === 'lora' ? 'hlc' : ''}`}>{EXTRACTOR_LABEL[s] || s}</th>)}</tr>
+            <tr>{names.map((s) => [<th key={`${s}a`} className={s === 'lora' ? 'hlc' : ''}>Accuracy</th>, <th key={`${s}f`} className={s === 'lora' ? 'hlc' : ''}>F1</th>])}</tr>
+          </thead>
+          <tbody>
+            {FIELDS.map(([f, label]) => (
+              <tr key={f}><td>{label}</td>{names.map((s) => [
+                <td key={`${s}a`} className={s === 'lora' ? 'hlc' : ''}>{cell(s, `${f}_accuracy`)}</td>,
+                <td key={`${s}f`} className={s === 'lora' ? 'hlc' : ''}>{cell(s, `${f}_f1`)}</td>])}</tr>
+            ))}
+            <tr className="total"><td>All fields (mean)</td>{names.map((s) => [
+              <td key={`${s}a`} className={s === 'lora' ? 'hlc' : ''}>{cell(s, 'all_fields_accuracy')}</td>,
+              <td key={`${s}f`} className={s === 'lora' ? 'hlc' : ''}>{cell(s, 'macro_f1')}</td>])}</tr>
+            <tr><td>Valid JSON</td>{names.map((s) => <td key={s} colSpan={2} className={s === 'lora' ? 'hlc' : ''}>{cell(s, 'json_validity', pct)}</td>)}</tr>
+          </tbody>
         </table>
       </div>
-      <p className="hint">Macro-F1 over destination, days, budget, interests and group. The generated split is template-like (keyword rules
-        reach 1.000), so the 60 hand-written hard requests (typos, code-switching, missing fields) are the meaningful test.</p>
+      <p className="hint">
+        n = {n} requests. Accuracy = exact match of the field. F1 = precision/recall of the field (set-based for the interests list; inventing a
+        value the request does not give counts as a false positive). Last row: mean accuracy and macro-F1 over the 5 fields.
+        {test === 'split' && ' The generated split is template-like (keyword rules reach 1.000), so the hard set is the meaningful test.'}
+      </p>
     </div>
   )
 }
