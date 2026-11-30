@@ -1,0 +1,2324 @@
+{
+ "retrieved": "2026-11-18",
+ "elements": [
+  {
+   "type": "node",
+   "id": 443181335,
+   "lat": 35.0593586,
+   "lon": 6.1680871,
+   "tags": {
+    "name": "Ghoufi",
+    "name:ar": "غوفي",
+    "name:en": "Ghoufi",
+    "name:fr": "Ghoufi",
+    "name:kab": "Ɣufi",
+    "place": "village",
+    "wikidata": "Q960102",
+    "wikimedia_commons": "Category:Ghoufi",
+    "wikipedia": "fr:Ghoufi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3239423954,
+   "lat": 24.5689898,
+   "lon": 9.4716254,
+   "tags": {
+    "geonames:id": "2506011",
+    "name": "أزلواز ⴰⵣⴻⵍⵡⴰⵣ",
+    "name:ar": "أزلواز",
+    "name:ber": "ⴰⵣⴻⵍⵡⴰⵣ",
+    "name:en": "Azelouaz",
+    "name:fr": "Azelouaz",
+    "name:kab": "Azelwaz",
+    "place": "village",
+    "wikidata": "Q13366561",
+    "wikimedia_commons": "Category:Ksar Azelouaz",
+    "wikipedia": "en:Azelouaz"
+   }
+  },
+  {
+   "type": "node",
+   "id": 3779761638,
+   "lat": 36.7844706,
+   "lon": 3.0578458,
+   "tags": {
+    "alt_name:ar": "قصبة الجزائر",
+    "alt_name:en": "Casbah of Algiers",
+    "description": "The Casbah of Algiers is a historic and labyrinthine quarter known for its narrow streets, traditional architecture, and vibrant culture, located in the heart of Algiers.",
+    "description:ar": "قصبة الجزائر هو حي تاريخي ومتاهة معروف بشوارعه الضيقة وهندسته المعمارية التقليدية وثقافته النابضة بالحياة، ويقع في قلب الجزائر العاصمة.",
+    "description:en": "The Casbah of Algiers is a historic and labyrinthine quarter known for its narrow streets, traditional architecture, and vibrant culture, located in the heart of Algiers.",
+    "description:fr": "La Casbah d'Alger est un quartier historique et labyrinthique connu pour ses rues étroites, son architecture traditionnelle et sa culture vibrante, située au cœur d'Alger.",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "name": "القصبة Casbah ⵝⴰⵇⵚⴻⴲⵝ",
+    "name:ar": "القصبة",
+    "name:ber": "ⵝⴰⵇⵚⴻⴲⵝ",
+    "name:en": "Casbah",
+    "name:fr": "Casbah",
+    "name:he": "קסבה",
+    "name:kab": "Taqṣebt",
+    "place": "suburb",
+    "population": "36762",
+    "population:date": "2008",
+    "ref:whc": "565",
+    "source:population": "https://www.ons.dz/collections/w16_p1.pdf",
+    "whc:inscription_date": "1992",
+    "wikidata": "Q662102",
+    "wikimedia_commons": "Category:Casbah of Algiers",
+    "wikipedia": "fr:Casbah d'Alger"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4637947041,
+   "lat": 36.1893905,
+   "lon": 5.4048812,
+   "tags": {
+    "addr:city": "سطيف",
+    "addr:city:ar": "سطيف",
+    "addr:city:fr": "Sétif",
+    "addr:country": "DZ",
+    "addr:postcode": "19000",
+    "addr:street": "Avenue du 8 Mai 1945",
+    "addr:street:ar": "شارع 8 ماي 1945",
+    "amenity": "fountain;drinking_water",
+    "artwork_type": "statue",
+    "description": "Statue de marbre blanc surmontant la fontaine d'Aïn El Fouara.",
+    "drinking_water": "yes",
+    "heritage": "yes",
+    "heritage:operator": "Algeria_Ministry_of_Culture",
+    "historic": "monument",
+    "material": "marble",
+    "name": "Aïn El Fouara; عين الفوارة",
+    "name:ar": "عين الفوارة",
+    "name:en": "Ain El Fouara Statue",
+    "name:fr": "Fontaine d'Aïn El Fouara",
+    "start_date": "1899",
+    "tourism": "artwork",
+    "wikidata": "Q3076109",
+    "wikimedia_commons": "Category:Ain El Fouara",
+    "wikipedia": "ar:نافورة عين الفوارة"
+   }
+  },
+  {
+   "type": "way",
+   "id": 26614341,
+   "center": {
+    "lat": 36.8010527,
+    "lon": 3.042617
+   },
+   "tags": {
+    "addr:city": "Bologhine",
+    "addr:street": "Rue Noureddine Mekeri",
+    "alt_name": "السيدة الإفريقية",
+    "alt_name:ar": "كاتدرائية السيدة الإفريقية",
+    "alt_name:es": "Basílica Menor de Nuestra Señora de África",
+    "alt_name_2": "Notre Dame",
+    "amenity": "place_of_worship",
+    "basilica": "minor",
+    "building": "basilica",
+    "denomination": "roman_catholic",
+    "name": "Cathédrale Notre-Dame d'Afrique كاتدرائية السيدة الإفريقية",
+    "name:ar": "كاتدرائية السيدة الأفريقية",
+    "name:el": "Βασιλική της Παναγίας της Αφρικής",
+    "name:en": "Our Lady of Africa Cathedral",
+    "name:es": "Catedral de Nuestra Señora de África",
+    "name:fr": "Cathédrale Notre-Dame d'Afrique",
+    "name:it": "Basilica di Nostra Signora d'Africa",
+    "religion": "christian",
+    "website": "https://eglise-catholique-algerie.org/",
+    "wikidata": "Q2088381",
+    "wikimedia_commons": "Category:Notre Dame d'Afrique",
+    "wikipedia": "ar:السيدة الإفريقية",
+    "wikipedia:es": "Basílica menor de Nuestra Señora de África"
+   }
+  },
+  {
+   "type": "way",
+   "id": 28511507,
+   "center": {
+    "lat": 36.7481862,
+    "lon": 3.0756884
+   },
+   "tags": {
+    "addr:city": "بلوزداد",
+    "addr:city:ar": "بلوزداد",
+    "addr:postcode": "16000",
+    "addr:street": "شارع حسيبة بن بوعلي",
+    "addr:street:ar": "شارع حسيبة بن بوعلي",
+    "alt_name:ar": "حديقة التجارب",
+    "alt_name:en": "Botanical Garden of Hamma",
+    "garden:type": "botanical",
+    "leisure": "garden",
+    "name": "Jardin d'essai du Hamma حديقة التجارب الحامة",
+    "name:ar": "حديقة التجارب الحامة",
+    "name:en": "El Hamma Experimental Garden",
+    "name:fa": "باغ تجربی حامه",
+    "name:fr": "Jardin d'essai d'El Hamma",
+    "phone": "+213 21 671 442",
+    "tourism": "attraction",
+    "wikidata": "Q608638",
+    "wikimedia_commons": "Category:Test Garden of Hamma",
+    "wikipedia": "ar:حديقة التجارب"
+   }
+  },
+  {
+   "type": "way",
+   "id": 90639349,
+   "center": {
+    "lat": 34.8708131,
+    "lon": -1.3385844
+   },
+   "tags": {
+    "historic": "archaeological_site",
+    "name": "Ruines de la mosquée de Mansourah -ⴰⵙⴻⴷⵍⵉ ⵏ ⵜⴰⵎⵣⴳⵉⴷⴰ ⵏ ⵎⴰⵏⵚⵓⵕⴰ",
+    "name:ar": "أثار مسجد المنصورة",
+    "name:fr": "Ruines de la mosquée de Mansourah",
+    "tourism": "attraction",
+    "wikidata": "Q12242783",
+    "wikimedia_commons": "Category:Old mosque of Mansourah",
+    "wikipedia": "en:Mansourah Mosque"
+   }
+  },
+  {
+   "type": "way",
+   "id": 100273033,
+   "center": {
+    "lat": 34.8809396,
+    "lon": -1.3088585
+   },
+   "tags": {
+    "historic": "castle",
+    "name": "Palais el-Mechouar",
+    "name:ar": "قصر المشور",
+    "name:en": "El-Mechouar Palace",
+    "name:es": "Palacio del Mexuar",
+    "name:fr": "Palais el-Mechouar",
+    "name:it": "Palazzo el-Mechouar",
+    "name:pt": "Palácio do Mexuar",
+    "wikidata": "Q3360854",
+    "wikimedia_commons": "Category:El Mechouar Palace",
+    "wikipedia": "fr:Palais El Mechouar"
+   }
+  },
+  {
+   "type": "way",
+   "id": 171552738,
+   "center": {
+    "lat": 36.5946299,
+    "lon": 2.4422403
+   },
+   "tags": {
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "archaeological_site",
+    "leisure": "park",
+    "name": "Ruines Romaines de Tipaza",
+    "name:ar": "الآثار الرومانية تيبازة",
+    "name:en": "Roman Ruins of Tipaza",
+    "name:fr": "Ruines Romaines de Tipaza",
+    "name:it": "Tipasa di Mauretania",
+    "ref:whc": "193",
+    "whc:inscription_date": "1982",
+    "wikidata": "Q3529269",
+    "wikimedia_commons": "Category:Ancient Roman archaeological sites in Tipaza",
+    "wikipedia": "fr:Tipasa de Maurétanie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 226928471,
+   "center": {
+    "lat": 36.7347562,
+    "lon": 3.140784
+   },
+   "tags": {
+    "addr:city": "Mohammadia",
+    "air_conditioning": "yes",
+    "alt_name": "المسجد الأعظم;مسجد الجزائر;مسجد الجزائر الأعظم;الجامع الأعظم الجزائر",
+    "alt_name:ar": "المسجد الأعظم;مسجد الجزائر;مسجد الجزائر الأعظم;الجامع الأعظم الجزائر",
+    "alt_name:en": "Djamaa el Djazair",
+    "alt_name:fr": "Djamaâ El Djazaïr",
+    "amenity": "place_of_worship",
+    "denomination": "sunni",
+    "description": "Djamaa el Djazair is the 3rd biggest mosque in the world after \"Masjid al-Haram\" in Mecca, and \"Al Masjid an Nabawi\" in Medina. This mosque houses the tallest minaret in the world and a variety of cultural and religious establishments.",
+    "description:ar": "يُعدّ جامع الجزائر ثالث أكبر مسجد في العالم بعد المسجد الحرام في مكة المكرمة والمسجد النبوي في المدينة المنورة. ويضم هذا المسجد أطول مئذنة في العالم، بالإضافة إلى العديد من المؤسسات الثقافية والدينية.",
+    "loc_name": "الجامع الأعظم",
+    "loc_name:ar": "الجامع الأعظم",
+    "loc_name:arq": "الجامع الكبير",
+    "name": "جامع الجزائر",
+    "name:ar": "جامع الجزائر",
+    "name:ber": "ⵜⴰⵎⵣⴳⵉⴷⴰ ⵏ ⵍⴷⵣⴰⵢⵔ",
+    "name:de": "Große Moschee von Algier",
+    "name:en": "Great mosque of Algiers",
+    "name:fr": "Grande mosquée d'Alger",
+    "name:he": "המסגד הגדול של אלג'יר",
+    "name:kab": "Tamezgida n Lezzayer",
+    "nat_name": "جامع الجزائر",
+    "official_name": "جامع الجزائر",
+    "operator": "ANRGMA",
+    "religion": "muslim",
+    "size": "400.000 m²",
+    "source": "FB: Algerie Mapper Team : (Superadlen)",
+    "start_date": "2024-02-25",
+    "website": "https://eldjamaa.dz/",
+    "wheelchair": "yes",
+    "wikidata": "Q23012984",
+    "wikimedia_commons": "Category:Djamaâ El Djazaïr",
+    "wikipedia": "ar:مسجد الجزائر"
+   }
+  },
+  {
+   "type": "way",
+   "id": 243563008,
+   "center": {
+    "lat": 36.574971,
+    "lon": 2.5527945
+   },
+   "tags": {
+    "access": "no",
+    "addr:city": "Sidi Rached",
+    "addr:postcode": "42250",
+    "addr:street": "Route de la mausolée",
+    "building": "ruins",
+    "historic": "tomb",
+    "name": "Mausolée Royal de Maurétanie الضريح الملكي الموريطاني",
+    "name:ar": "الضريح الملكي الموريطاني",
+    "name:en": "Royal Mausoleum of Mauretania",
+    "name:fr": "Mausolée Royal de Maurétanie",
+    "name:it": "Mausoleo reale di Mauretania",
+    "tomb": "mausoleum",
+    "tourism": "attraction",
+    "wikidata": "Q3301866",
+    "wikimedia_commons": "Category:Royal Mausoleum of Mauretania",
+    "wikipedia": "fr:Mausolée royal de Maurétanie"
+   }
+  },
+  {
+   "type": "way",
+   "id": 257564804,
+   "center": {
+    "lat": 36.3208997,
+    "lon": 5.7354314
+   },
+   "tags": {
+    "archaeological_site": "settlement",
+    "barrier": "wall",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "archaeological_site",
+    "historic:civilization": "roman",
+    "name": "Djémila",
+    "name:ar": "جميلة",
+    "name:be": "Джэміла",
+    "name:eo": "Ĝemilo",
+    "name:eu": "Djemila",
+    "name:fa": "جمیلا",
+    "name:fr": "Djemila",
+    "name:he": "ג'ימילה",
+    "name:hr": "Džemila",
+    "name:hu": "Dzsemíla",
+    "name:it": "Cuicul (Djémila)",
+    "name:ja": "ジェミラ",
+    "name:ka": "ჯემილა",
+    "name:ko": "제밀라",
+    "name:la": "Cuicul",
+    "name:lt": "Džemila",
+    "name:ne": "जेमिला",
+    "name:pl": "Dżamila",
+    "name:ru": "Джемила",
+    "name:sw": "Djemila",
+    "name:uk": "Джеміла",
+    "name:vi": "Djemila",
+    "old_name": "Cuicul",
+    "ref:whc": "191",
+    "website": "https://whc.unesco.org/en/list/191",
+    "whc:inscription_date": "1982",
+    "wikidata": "Q457362",
+    "wikipedia": "fr:Djemila"
+   }
+  },
+  {
+   "type": "way",
+   "id": 264333156,
+   "center": {
+    "lat": 36.7461058,
+    "lon": 3.0723125
+   },
+   "tags": {
+    "addr:city": "Alger",
+    "addr:housenumber": "178",
+    "addr:street": "Place Dar Essalem",
+    "building": "yes",
+    "name": "Musée national des beaux-arts d'Alger",
+    "name:ar": "المتحف الوطني للفنون الجميلة",
+    "name:de": "Museum der bildenden Künste",
+    "name:en": "National Museum of Fine Arts of Algiers",
+    "name:fr": "Musée des Beaux-Arts",
+    "phone": "+21321664916",
+    "tourism": "museum",
+    "website": "http://www.musee-beauxarts.dz/",
+    "wikidata": "Q2912600",
+    "wikimedia_commons": "Category:National Museum of Fine Arts of Algiers",
+    "wikipedia": "en:National Museum of Fine Arts of Algiers"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266446235,
+   "center": {
+    "lat": 35.4894639,
+    "lon": 6.2547942
+   },
+   "tags": {
+    "alt_name": "Castra Lambaesis",
+    "alt_name:ar": "كاسترا لامبايسيس",
+    "archaeological_site": "city",
+    "historic": "archaeological_site",
+    "historic:civilization": "ancient_roman",
+    "image": "https://sfac-info.fr/wp-content/uploads/2019/03/Aquarelle.jpg",
+    "name": "Lambaesis لامبايزيس",
+    "name:ar": "لامبايزيس",
+    "name:it": "Lambaesis",
+    "source": "bing",
+    "start_date": "0081",
+    "website": "https://en.wikipedia.org/wiki/Castra",
+    "wikidata": "Q1309744",
+    "wikimedia_commons": "Category:Lambese",
+    "wikipedia": "ar:لامبايزيس"
+   }
+  },
+  {
+   "type": "way",
+   "id": 266446803,
+   "center": {
+    "lat": 35.7070701,
+    "lon": 6.4346439
+   },
+   "tags": {
+    "addr:city": "Batna",
+    "addr:street": "Rue CW165",
+    "alt_name": "Madghacen",
+    "building": "yes",
+    "historic": "archaeological_site",
+    "name": "Medracen",
+    "name:ar": "إيمدغاسن",
+    "wikidata": "Q1538575",
+    "wikimedia_commons": "Category:Medracen",
+    "wikipedia": "fr:Medracen"
+   }
+  },
+  {
+   "type": "way",
+   "id": 267210976,
+   "center": {
+    "lat": 36.7850969,
+    "lon": 3.0607521
+   },
+   "tags": {
+    "addr:city": "Alger Centre",
+    "amenity": "place_of_worship",
+    "building": "mosque",
+    "denomination": "sunni",
+    "historic": "heritage",
+    "historic:civilization": "ottoman",
+    "historic:period": "modern",
+    "name": "جامع كتشاوة",
+    "name:ar": "جامع كتشاوة",
+    "name:de": "Ketschawa-Moschee",
+    "name:en": "Ketchaoua Mosque",
+    "name:es": "Mezquita de Kechaoua",
+    "name:fr": "Mosquée Ketchaoua",
+    "name:it": "Moschea Ketchaoua",
+    "name:ru": "Мечеть Кетшава",
+    "religion": "muslim",
+    "source": "FB: Algerie Mapper Team : (Superadlen)",
+    "tourism": "yes",
+    "wikidata": "Q2471799",
+    "wikimedia_commons": "Category:Ketchaoua Mosque",
+    "wikipedia": "fr:Mosquée Ketchaoua",
+    "year_of_construction": "1612"
+   }
+  },
+  {
+   "type": "way",
+   "id": 312353688,
+   "center": {
+    "lat": 36.3628797,
+    "lon": 6.6071378
+   },
+   "tags": {
+    "addr:city": "Constantine",
+    "addr:postcode": "25000",
+    "addr:street": "Coudiat Ali",
+    "building": "yes",
+    "name": "Musée Public National Cirta",
+    "name:fr": "Musée Public National Cirta",
+    "opening_hours": "Su-Th 08:30-16:30; Fr 10:00-12:00, 14:00-20:00; Sa 10:00-12:00, 13:00-20:00",
+    "phone": "+213 31 921 938",
+    "tourism": "museum",
+    "website": "http://cirtamuseum.org.dz",
+    "wikidata": "Q16665606",
+    "wikimedia_commons": "Category:Cirta National Museum",
+    "wikipedia": "fr:Musée Cirta"
+   }
+  },
+  {
+   "type": "way",
+   "id": 324456135,
+   "center": {
+    "lat": 36.3751978,
+    "lon": 6.6136928
+   },
+   "tags": {
+    "building": "yes",
+    "historic": "monument",
+    "level": "6",
+    "name": "Monument aux morts",
+    "wikidata": "Q21012240",
+    "wikimedia_commons": "Category:Monument aux morts de Constantine"
+   }
+  },
+  {
+   "type": "way",
+   "id": 331768105,
+   "center": {
+    "lat": 35.4837052,
+    "lon": 6.4670134
+   },
+   "tags": {
+    "access": "customers",
+    "alt_name": "Timgad",
+    "archaeological_site": "city",
+    "boundary": "protected_area",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/194",
+    "historic": "archaeological_site",
+    "historic:civilization": "ancient_roman",
+    "historic:period": "late_antiquity",
+    "leisure": "park",
+    "name": "Ruines Romaines de Timgad",
+    "name:ar": "الآثار الرومانية تيمقاد",
+    "name:de": "Römische Ruinen von Timgad",
+    "name:en": "Roman ruins of Timgad",
+    "name:es": "Yacimiento Arqueológico de Timgad",
+    "name:fr": "Ruines Romaines de Timgad",
+    "name:it": "Sito archeologico di Timgad",
+    "name:la": "Thamugadis",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "protect_class": "22",
+    "ref:whc": "194",
+    "ruins": "yes",
+    "whc:criteria": "(ii),(iii),(iv)",
+    "whc:inscription_date": "1982",
+    "whc:name": "Timgad",
+    "wikidata": "Q459629",
+    "wikimedia_commons": "Category:Timgad",
+    "wikipedia": "fr:Timgad"
+   }
+  },
+  {
+   "type": "way",
+   "id": 360435681,
+   "center": {
+    "lat": 35.6958058,
+    "lon": -0.6450044
+   },
+   "tags": {
+    "addr:city": "Oran",
+    "addr:postcode": "31000",
+    "addr:street": "Boulevard Zabana",
+    "fee": "yes",
+    "name": "Musée National Ahmed Zabana",
+    "name:ar": "المتحف الوطني أحمد زبانة",
+    "name:en": "Ahmed Zabana National Museum",
+    "name:fr": "Musée National Ahmed Zabana",
+    "operator": "Ministère de la culture",
+    "phone": "+213 41 403 781",
+    "tourism": "museum",
+    "website": "https://www.oran-dz.com/culture/musee/musee-national-zabana-oran.html",
+    "wikidata": "Q3329040",
+    "wikimedia_commons": "Category:Musée National Ahmed Zabana (Oran)",
+    "wikipedia": "fr:Musée National Zabana d'Oran"
+   }
+  },
+  {
+   "type": "way",
+   "id": 370342095,
+   "center": {
+    "lat": 36.7457045,
+    "lon": 3.0697322
+   },
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Mémorial du martyr",
+    "name:ar": "مقام الشهيد",
+    "name:en": "Martyrs Memorial",
+    "name:fr": "Mémorial du martyr",
+    "start_date": "1982",
+    "tourism": "attraction",
+    "wikidata": "Q3056085",
+    "wikimedia_commons": "Category:Martyrs' Memorial, Algiers",
+    "wikipedia": "fr:Mémorial du martyr (Alger)"
+   }
+  },
+  {
+   "type": "way",
+   "id": 530564404,
+   "center": {
+    "lat": 32.4820039,
+    "lon": 3.6648859
+   },
+   "tags": {
+    "geonames:id": "2486601",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/188",
+    "name": "M'Zab",
+    "name:ar": "مزاب",
+    "name:ca": "Mzab",
+    "name:da": "M'Zab-dalen",
+    "name:en": "M'zab",
+    "name:es": "Valle de M'Zab",
+    "name:fi": "M’zabin laakso",
+    "name:fr": "M'Zab",
+    "name:hu": "Mzab-völgy",
+    "name:it": "Mzab",
+    "name:ja": "ムザブ",
+    "name:kab": "Mẓab",
+    "name:lt": "Mzabo slėnis",
+    "name:pt": "Vale de M'Zab",
+    "name:ro": "Valea uedului M'Zab",
+    "name:ru": "Мзаб",
+    "name:tr": "M'Zab",
+    "place": "region",
+    "ref:whc": "188",
+    "whc:criteria": "(ii),(iii),(v)",
+    "whc:inscription_date": "1982",
+    "wikidata": "Q724484",
+    "wikimedia_commons": "Category:Mzab",
+    "wikipedia": "fr:Mzab"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 5397416,
+   "center": {
+    "lat": 36.3468558,
+    "lon": 6.6032784
+   },
+   "tags": {
+    "addr:city": "Constantine",
+    "addr:postcode": "25000",
+    "amenity": "place_of_worship",
+    "building": "mosque",
+    "denomination": "sunni",
+    "name": "Mosquée Emir Abdelkader",
+    "name:ar": "مسجد الأمير عبد القادر",
+    "name:en": "Emir Abdelkader Mosque",
+    "name:fr": "Mosquée Emir Abdelkader",
+    "religion": "muslim",
+    "type": "multipolygon",
+    "website": "http://www.univ-emir.dz/",
+    "wikidata": "Q3846204",
+    "wikipedia": "fr:Mosquée Émir Abdelkader"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 6991177,
+   "center": {
+    "lat": 35.7050492,
+    "lon": -0.6501649
+   },
+   "tags": {
+    "addr:city": "Oran",
+    "addr:postcode": "31000",
+    "addr:suburb": "Sidi El Houari",
+    "alt_name": "Mosquée de Pacha",
+    "alt_name:ar": "مسجد الباشا",
+    "alt_name:fr": "Mosquée de Pacha",
+    "amenity": "place_of_worship",
+    "building": "mosque",
+    "denomination": "sunni",
+    "name": "مسجد حسن الباشا",
+    "name:ar": "مسجد حسن الباشا",
+    "name:es": "Mezquita de Hassan Pasha",
+    "name:fr": "Mosquée de Hassan Pacha",
+    "name:ru": "Мечеть Хасана-паши",
+    "religion": "muslim",
+    "type": "multipolygon",
+    "wikidata": "Q1469697",
+    "wikipedia": "fr:Mosquée de Hassan Pacha"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 14581869,
+   "center": {
+    "lat": 34.8837264,
+    "lon": -1.3104274
+   },
+   "tags": {
+    "addr:city": "Tlemcen",
+    "addr:postcode": "13000",
+    "amenity": "place_of_worship",
+    "building": "mosque",
+    "denomination": "sunni",
+    "historic": "monument",
+    "loc_name": "الجامع الكبير",
+    "name": "الجامع الكبير",
+    "name:ar": "المسجد الكبير",
+    "name:arq": "الجامع الكبير",
+    "name:en": "Great mosque",
+    "name:fr": "La Grande Mosquée",
+    "religion": "muslim",
+    "type": "multipolygon",
+    "wikidata": "Q2989371",
+    "wikipedia": "fr:Grande Mosquée de Tlemcen"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 17865775,
+   "center": {
+    "lat": 35.7097513,
+    "lon": -0.6635317
+   },
+   "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "catholic",
+    "heritage": "yes",
+    "name": "Eglise Santa Cruz",
+    "name:es": "Iglesia de Santa Cruz",
+    "religion": "christian",
+    "type": "multipolygon",
+    "wikidata": "Q2957265",
+    "wikipedia": "fr:Chapelle de Santa Cruz"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 18668624,
+   "center": {
+    "lat": 36.7603824,
+    "lon": 3.0463803
+   },
+   "tags": {
+    "addr:city": "Alger",
+    "addr:housenumber": "3",
+    "addr:postcode": "16000",
+    "addr:street": "شارع فرانكلين روزفلت",
+    "building": "yes",
+    "castle_type": "stately",
+    "contact:facebook": "MuseeDuBardoAlgerie",
+    "contact:instagram": "museebardo.dz",
+    "email": "contact@bardo-dz.com",
+    "historic": "castle",
+    "name": "Musée National du Bardo",
+    "name:ar": "المتحف الوطني باردو",
+    "name:de": "Bardo Nationalmuseum",
+    "name:en": "Bardo National Museum of Prehistory and Ethnography",
+    "name:fr": "Musée Public National du Bardo",
+    "name:it": "Museo nazionale del Bardo",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "operator": "Ministère de la Culture",
+    "phone": "+213 21 612 677;+213 21 647 641",
+    "type": "multipolygon",
+    "website": "https://museebardo.dz/",
+    "wikidata": "Q3330730",
+    "wikimedia_commons": "Category:Bardo National Museum (Algiers)",
+    "wikipedia": "fr:Musée national du Bardo (Algérie)"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4805793122,
+   "lat": 32.4736489,
+   "lon": 3.7448504,
+   "tags": {
+    "historic": "tomb",
+    "name": "Mausolée Sidi Brahim",
+    "name:ar": "ضريح آمي ابراهيم",
+    "name:fr": "Mausolée Sidi Brahim",
+    "name:it": "Mausoleo Sidi Ibrahim",
+    "tomb": "mausoleum",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "type": "way",
+   "id": 273323238,
+   "center": {
+    "lat": 36.7454446,
+    "lon": 3.0706908
+   },
+   "tags": {
+    "building": "yes",
+    "name": "Musée du Moudjahid",
+    "name:ar": "متحف المجاهد",
+    "name:fr": "Musée du Moudjahid",
+    "tourism": "museum"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1080115615,
+   "center": {
+    "lat": 35.7117207,
+    "lon": -0.6255199
+   },
+   "tags": {
+    "addr:city": "Oran ⵡⴻⵀⵔⴰⵏ وهران",
+    "addr:street": "نهج النصر",
+    "leisure": "park",
+    "name": "Esplanade front de mer"
+   }
+  }
+ ],
+ "finds": {
+  "pecherie_algiers": [
+   {
+    "type": "node",
+    "id": 2672811241,
+    "lat": 36.7911024,
+    "lon": 3.0532167,
+    "tags": {
+     "addr:country": "DZ",
+     "addr:street": "Boulevard du Colonel Lotfi",
+     "amenity": "restaurant",
+     "name": "Ben Sarié"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2672817383,
+    "lat": 36.7914575,
+    "lon": 3.0520008,
+    "tags": {
+     "amenity": "fast_food",
+     "brand": "Pizza Pizza",
+     "brand:ar": "بيتزا بيتزا",
+     "brand:fr": "Pizza Pizza",
+     "brand:wikidata": "Q1194143",
+     "brand:wikipedia": "fr:Pizza Pizza",
+     "cuisine": "pizza",
+     "name": "Pizza Pizza",
+     "name:ar": "بيتزا بيتزا",
+     "name:de": "Pizza Pizza",
+     "name:fr": "Pizza Pizza",
+     "takeaway": "yes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2672821820,
+    "lat": 36.7923076,
+    "lon": 3.0525811,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Pizza Pizza",
+     "name:fr": "Ali baba"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2675822954,
+    "lat": 36.7909152,
+    "lon": 3.052405,
+    "tags": {
+     "addr:country": "DZ",
+     "addr:street": "Boulevard du Colonel Lotfi",
+     "amenity": "restaurant",
+     "name": "YaYou Pizza Express",
+     "name:fr": "Yayou Pizza Express"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2675822966,
+    "lat": 36.7907854,
+    "lon": 3.0511071,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Pizza Express",
+     "name:fr": "Pizza Express",
+     "not:brand:wikidata": "Q662845"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2675879074,
+    "lat": 36.7901309,
+    "lon": 3.052429,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "cuisine": "regional",
+     "name": "El Roudji",
+     "name:fr": "El Roudji",
+     "outdoor_seating": "yes",
+     "shop": "seafood",
+     "stars": "5"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2701270053,
+    "lat": 36.7896171,
+    "lon": 3.0529872,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Grantita",
+     "name:ar": "كرانتيتا",
+     "name:fr": "Grantita"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2701270055,
+    "lat": 36.7904228,
+    "lon": 3.0524655,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Poisson rouge",
+     "name:fr": "Poisson rouge"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2701270056,
+    "lat": 36.7909236,
+    "lon": 3.0526971,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Chewai El Cherke",
+     "name:fr": "Chewai El Cherke"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2759395830,
+    "lat": 36.7711266,
+    "lon": 3.0589492,
+    "tags": {
+     "addr:city": "Alger-Centre",
+     "addr:city:ar": "الجزائر الوسطى",
+     "addr:city:fr": "Alger-Centre",
+     "addr:housenumber": "10",
+     "addr:street": "Boulevard Colonel Amirouche",
+     "addr:street:fr": "Boulevard Colonel Amirouche",
+     "amenity": "restaurant",
+     "name": "Restaurant universitaire Amirouche",
+     "name:ar": "مطعم جامعي",
+     "name:fr": "Restaurant universitaire Amirouche",
+     "smoking": "no"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2763844689,
+    "lat": 36.7881938,
+    "lon": 3.0621557,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Restaurant Sdi Khaled",
+     "name:ar": "مطعم سيدي خالد"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2964720642,
+    "lat": 36.791863,
+    "lon": 3.0520929,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Olympique",
+     "name:fr": "Olympique"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2964720662,
+    "lat": 36.7910758,
+    "lon": 3.051992,
+    "tags": {
+     "addr:country": "DZ",
+     "addr:street": "Boulevard du Colonel Lotfi",
+     "amenity": "restaurant",
+     "name": "H24",
+     "name:fr": "H24"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2964720774,
+    "lat": 36.7908731,
+    "lon": 3.0516876,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Yarjana",
+     "name:fr": "Yarjana"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3009229273,
+    "lat": 36.7858934,
+    "lon": 3.0653652,
+    "tags": {
+     "addr:city": "Alger Centre",
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "cuisine": "regional",
+     "name": "Belazur",
+     "name:ar": "بيلازور",
+     "name:fr": "Belazur"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3017253558,
+    "lat": 36.7847432,
+    "lon": 3.0639606,
+    "tags": {
+     "addr:city": "الجزائر الوسطى",
+     "addr:city:ar": "الجزائر الوسطى",
+     "amenity": "restaurant",
+     "cuisine": "regional",
+     "name": "Sidi brahim",
+     "name:ar": "سيدي ابراهيم"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3046316761,
+    "lat": 36.7918877,
+    "lon": 3.0600009,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "l'esplanade",
+     "name:ar": "لسبلاناد"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3051706936,
+    "lat": 36.7867556,
+    "lon": 3.0630722,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "England food"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3064999959,
+    "lat": 36.7723254,
+    "lon": 3.0577567,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "la lascade",
+     "name:fr": "La Lascade"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3150325302,
+    "lat": 36.7764036,
+    "lon": 3.0588347,
+    "tags": {
+     "addr:city": "الجزائر الوسطى",
+     "addr:city:ar": "الجزائر الوسطى",
+     "amenity": "restaurant",
+     "diet:halal": "yes",
+     "language:ar": "main",
+     "name": "Kaws Kozah;قوس قزح.",
+     "name:ar": "قوس قزح.",
+     "name:fr": "Kaws Kozah"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3262556266,
+    "lat": 36.7908903,
+    "lon": 3.0514159,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Garantika",
+     "name:fr": "Garantika"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3734659750,
+    "lat": 36.7908594,
+    "lon": 3.0510816,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Zelabia",
+     "name:fr": "Zelabia"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3734659772,
+    "lat": 36.7917186,
+    "lon": 3.0511648,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Marché b.e.o"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3764904547,
+    "lat": 36.7911966,
+    "lon": 3.0600336,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "traditionnelle"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3780773574,
+    "lat": 36.7728309,
+    "lon": 3.0601051,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "famille",
+     "name:fr": "Famille"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3780773991,
+    "lat": 36.7732378,
+    "lon": 3.0600925,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Mondolin",
+     "name:fr": "Mondolin"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3787089739,
+    "lat": 36.7900943,
+    "lon": 3.0591607,
+    "tags": {
+     "amenity": "fast_food",
+     "name": "Ikram",
+     "name:ar": "إكرام",
+     "name:fr": "Ikram"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4081297458,
+    "lat": 36.7845031,
+    "lon": 3.0635255,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Marhaba"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4208929124,
+    "lat": 36.7911714,
+    "lon": 3.0600932,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Salmoune"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4254356991,
+    "lat": 36.7727506,
+    "lon": 3.0579007,
+    "tags": {
+     "addr:country": "DZ",
+     "addr:housenumber": "3",
+     "addr:postcode": "16000",
+     "addr:street": "Boulevard Mohamed Khemisti",
+     "amenity": "restaurant",
+     "name": "Take a break Bourekerie",
+     "name:fr": "Take A Break Bourekerie",
+     "opening_hours": "Sa-Th 09:00-22:00",
+     "phone": "06 61471967"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4396688079,
+    "lat": 36.7775171,
+    "lon": 3.0587823,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "cuisine": "pizza",
+     "name": "Pizzéria favoris",
+     "name:fr": "Pizzéria favoris"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4974196214,
+    "lat": 36.7734039,
+    "lon": 3.0589796,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Top Chicken",
+     "name:fr": "Top Chicken"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5081275997,
+    "lat": 36.7903357,
+    "lon": 3.0605595,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Pizza Time",
+     "name:ar": "بيتزا تايم"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5491888621,
+    "lat": 36.7751604,
+    "lon": 3.0590562,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Le Tyrolien",
+     "name:ar": "لو تيروليان",
+     "name:fr": "Le Tyrolien"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5640122422,
+    "lat": 36.7725727,
+    "lon": 3.0574381,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Woody grill",
+     "name:fr": "Woody Grill"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5649982921,
+    "lat": 36.787018,
+    "lon": 3.0591694,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "البيت نورة التقليدي",
+     "name:ar": "البيت نورة التقليدي",
+     "name:fr": "Maison Traditionnel Noura",
+     "name:it": "Casa Tradizionale Noura"
+    }
+   },
+   {
+    "type": "node",
+    "id": 6513770885,
+    "lat": 36.7785959,
+    "lon": 3.0586375,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Le Roi de la Loubia",
+     "name:fr": "Le Roi de la Loubia"
+    }
+   },
+   {
+    "type": "node",
+    "id": 11928109442,
+    "lat": 36.786226,
+    "lon": 3.0583041,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Le repère"
+    }
+   },
+   {
+    "type": "node",
+    "id": 11940759381,
+    "lat": 36.7855728,
+    "lon": 3.0574765,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Restaurant Stah El Behdja"
+    }
+   },
+   {
+    "type": "node",
+    "id": 11940759382,
+    "lat": 36.7854058,
+    "lon": 3.0568517,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Le Petit Pêcheur Baba aarodj Restaurant"
+    }
+   },
+   {
+    "type": "node",
+    "id": 12384427201,
+    "lat": 36.7904039,
+    "lon": 3.0599571,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "mimina"
+    }
+   },
+   {
+    "type": "node",
+    "id": 12779093708,
+    "lat": 36.7895748,
+    "lon": 3.061065,
+    "tags": {
+     "amenity": "fast_food",
+     "cuisine": "pizza",
+     "name": "3 Fromatges"
+    }
+   },
+   {
+    "type": "node",
+    "id": 14379014301,
+    "lat": 36.7787052,
+    "lon": 3.0584548,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "5 freres",
+     "name:fr": "5 freres"
+    }
+   },
+   {
+    "type": "way",
+    "id": 267210000,
+    "center": {
+     "lat": 36.7852112,
+     "lon": 3.0653095
+    },
+    "tags": {
+     "addr:street": "Rue d'Angkor",
+     "amenity": "restaurant",
+     "building": "yes",
+     "cuisine": "fish_and_chips",
+     "name": "Le Dauphin",
+     "name:ar": "الدلفين",
+     "phone": "+2135 53 47 00 32"
+    }
+   },
+   {
+    "type": "way",
+    "id": 1124100836,
+    "center": {
+     "lat": 36.7743098,
+     "lon": 3.0590123
+    },
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "building": "commercial",
+     "name": "Pizza Pizza",
+     "name:ar": "بيتزا بيتزا",
+     "name:fr": "Pizza Pizza"
+    }
+   }
+  ],
+  "souika_constantine": [
+   {
+    "type": "node",
+    "id": 3156628703,
+    "lat": 36.3539391,
+    "lon": 6.6059651,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Gondol"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4463488791,
+    "lat": 36.3576469,
+    "lon": 6.6043873,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Restaurant DarDiaf",
+     "name:en": "Restaurant DarDiaf",
+     "name:fr": "Restaurant DarDiaf",
+     "toilets:wheelchair": "yes",
+     "wheelchair": "yes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4827541625,
+    "lat": 36.3517851,
+    "lon": 6.6127106,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Les platanes",
+     "name:ar": "Les platanes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5640132038,
+    "lat": 36.3630257,
+    "lon": 6.6085514,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Tiddis",
+     "name:fr": "Tiddis",
+     "wheelchair": "yes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 8273544519,
+    "lat": 36.3698549,
+    "lon": 6.6150934,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Bagoya",
+     "name:fr": "Bagoya"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10276486962,
+    "lat": 36.3620638,
+    "lon": 6.6077805,
+    "tags": {
+     "amenity": "restaurant",
+     "cuisine": "pizza",
+     "name": "Pizza Time Turtle Tacos",
+     "name:fr": "Pizza Time Turtle Tacos"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10278415600,
+    "lat": 36.366694,
+    "lon": 6.6145823,
+    "tags": {
+     "addr:city": "Constantine",
+     "addr:housenumber": "58",
+     "addr:postcode": "25000",
+     "addr:street": "شارع العربي بن مهيدي",
+     "amenity": "restaurant",
+     "contact:facebook": "DMTEX.IGHERSSAN",
+     "contact:instagram": "restaurant_igherssan",
+     "cuisine": "arab;pizza;regional",
+     "email": "igherssan.restaurant@gmail.com",
+     "name": "Restaurant Igherssan",
+     "name:fr": "Restaurant Igherssan",
+     "opening_hours": "Mo-Su 08:00-23:00",
+     "outdoor_seating": "yes",
+     "phone": "+213 560 906 580;+213 770 720 000;+213 31 877 357"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10865854530,
+    "lat": 36.3688257,
+    "lon": 6.6204404,
+    "tags": {
+     "amenity": "fast_food",
+     "name": "Lilou Pizza"
+    }
+   },
+   {
+    "type": "node",
+    "id": 13751192701,
+    "lat": 36.3601922,
+    "lon": 6.6070757,
+    "tags": {
+     "addr:housenumber": "36",
+     "addr:postcode": "25000",
+     "addr:street": "شارع عبان رمضان",
+     "amenity": "restaurant",
+     "name": "Nabeul Cuisine Tunisienne",
+     "name:fr": "Nabeul Cuisine Tunisienne",
+     "opening_hours": "Sa-Th 11:00-23:00",
+     "phone": "+213784212951"
+    }
+   },
+   {
+    "type": "node",
+    "id": 13751194801,
+    "lat": 36.3601922,
+    "lon": 6.6070757,
+    "tags": {
+     "addr:housenumber": "36",
+     "addr:postcode": "25000",
+     "addr:street": "شارع عبان رمضان",
+     "amenity": "restaurant",
+     "name": "Nabeul Cuisine Tunisienne",
+     "name:fr": "Nabeul Cuisine Tunisienne",
+     "opening_hours": "Sa-Th 11:00-23:00",
+     "phone": "+213784212951",
+     "website": "https://www.instagram.com/nabeulrestaurant/"
+    }
+   },
+   {
+    "type": "node",
+    "id": 13755165301,
+    "lat": 36.3622542,
+    "lon": 6.6047882,
+    "tags": {
+     "addr:housenumber": "9",
+     "addr:postcode": "25000",
+     "addr:street": "Rue des frères Neghigroud",
+     "amenity": "restaurant",
+     "cuisine": "local",
+     "name": "قعدات زمان للمأكولات والحلويات التقليدية",
+     "name:en": "Kaadet Zman",
+     "name:fr": "Qaadat Zaman",
+     "opening_hours": "Mo-Su 12:00-00:00",
+     "phone": "0549888906",
+     "self_service": "no"
+    }
+   }
+  ],
+  "batna_chakhchoukha": [
+   {
+    "type": "node",
+    "id": 3558646961,
+    "lat": 35.5556257,
+    "lon": 6.1800092,
+    "tags": {
+     "addr:city": "باتنة",
+     "addr:city:ar": "باتنة",
+     "amenity": "restaurant",
+     "cuisine": "arab",
+     "name": "مطعم القبائل",
+     "name:ar": "مطعم القبائل",
+     "name:fr": "Restaurant Kabyle"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4768948125,
+    "lat": 35.5484679,
+    "lon": 6.1681084,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Pizzéria la mamma",
+     "name:ar": "Pizzéria la mamma"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4770289126,
+    "lat": 35.5486041,
+    "lon": 6.165215,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Petit prince",
+     "name:ar": "Petit prince"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4771094824,
+    "lat": 35.5517237,
+    "lon": 6.1640743,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "توفيق",
+     "name:ar": "توفيق"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4771095023,
+    "lat": 35.5519724,
+    "lon": 6.1646347,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Chicoula pizza",
+     "name:ar": "Chicoula pizza"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4771878221,
+    "lat": 35.5463271,
+    "lon": 6.1574551,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Prestige",
+     "name:ar": "Prestige"
+    }
+   },
+   {
+    "type": "node",
+    "id": 6424218586,
+    "lat": 35.556187,
+    "lon": 6.1785567,
+    "tags": {
+     "addr:street": "Rue Ben Badis",
+     "amenity": "restaurant",
+     "cuisine": "arab",
+     "internet_access": "wlan",
+     "name": "Abu Sultan"
+    }
+   },
+   {
+    "type": "node",
+    "id": 6575559085,
+    "lat": 35.5488559,
+    "lon": 6.1648952,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "سانتا كلارا فود",
+     "name:ar": "سانتا كلارا فود",
+     "name:en": "Santa Clara food",
+     "name:fr": "Santa Clara food"
+    }
+   },
+   {
+    "type": "node",
+    "id": 6860809934,
+    "lat": 35.5532837,
+    "lon": 6.1660363,
+    "tags": {
+     "addr:postcode": "05000",
+     "addr:street": "Rue A.G.",
+     "amenity": "fast_food",
+     "email": "alloburger05@gmail.com",
+     "internet_access": "wlan",
+     "name": "Allo Burger",
+     "opening_hours": "24/7",
+     "operator": "Livraison Gratuite 07 79 72 79 79 / 06 57 17 75 75",
+     "phone": "0657177575",
+     "website": "https://www.instagram.com/allo_burger/"
+    }
+   },
+   {
+    "type": "node",
+    "id": 12363071901,
+    "lat": 35.551051,
+    "lon": 6.1554713,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "خيمة سيدي عقبة"
+    }
+   }
+  ],
+  "djemila_museum": [
+   {
+    "type": "way",
+    "id": 1296445991,
+    "center": {
+     "lat": 36.3170144,
+     "lon": 5.7361746
+    },
+    "tags": {
+     "name": "Archaeological Museum of Djmila",
+     "tourism": "museum"
+    }
+   }
+  ],
+  "setif_museum": [
+   {
+    "type": "node",
+    "id": 5611621781,
+    "lat": 36.1811021,
+    "lon": 5.4053978,
+    "tags": {
+     "name": "Chambre de l'artisanat",
+     "tourism": "museum"
+    }
+   },
+   {
+    "type": "way",
+    "id": 314916286,
+    "center": {
+     "lat": 36.1919013,
+     "lon": 5.4099283
+    },
+    "tags": {
+     "addr:city": "سطيف",
+     "addr:postcode": "19000",
+     "addr:street": "شارع جيش التحرير الوطني",
+     "building": "yes",
+     "name": "Musée Archéologique de Sétif;المتحف العمومي الوطني سطيف",
+     "name:ar": "المتحف العمومي الوطني سطيف",
+     "name:de": "Archäologisches Museum von Sétif",
+     "name:es": "Museo Arqueológico de Setif",
+     "name:fr": "Musée Archéologique de Sétif",
+     "tourism": "museum",
+     "wikidata": "Q106834544",
+     "wikimedia_commons": "Category:Sétif Museum",
+     "wikipedia": "ar:المتحف الأثري في سطيف"
+    }
+   },
+   {
+    "type": "way",
+    "id": 377601469,
+    "center": {
+     "lat": 36.1871553,
+     "lon": 5.4052216
+    },
+    "tags": {
+     "building": "yes",
+     "name": "Musée du Moudjahid",
+     "name:fr": "Musée du Moudjahid",
+     "ref": "CV.ilot 47- 1",
+     "tourism": "museum"
+    }
+   }
+  ],
+  "tipaza_port_food": [
+   {
+    "type": "node",
+    "id": 2720663173,
+    "lat": 36.5931136,
+    "lon": 2.4471677,
+    "tags": {
+     "addr:city": "Tipaza",
+     "addr:city:fr": "Tipaza",
+     "amenity": "restaurant",
+     "name": "Le Romana",
+     "name:fr": "Le Romana"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2720663181,
+    "lat": 36.5929352,
+    "lon": 2.4463969,
+    "tags": {
+     "amenity": "fast_food",
+     "cuisine": "pizza",
+     "name": "Pizza Nova",
+     "name:fr": "Pizza Nova",
+     "not:brand:wikidata": "Q7199971",
+     "takeaway": "yes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 2940393676,
+    "lat": 36.5928968,
+    "lon": 2.4502386,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Poisson Tipaza",
+     "name:fr": "Poisson Tipaza"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4573970589,
+    "lat": 36.593116,
+    "lon": 2.4502386,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Restaurant Le Dauphin",
+     "name:fr": "Restaurant Dauphin"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5951340185,
+    "lat": 36.5909058,
+    "lon": 2.4468493,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "عند كادر",
+     "name:ar": "عند كادر",
+     "name:fr": "Chez Kader"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10028182997,
+    "lat": 36.5904811,
+    "lon": 2.4482024,
+    "tags": {
+     "addr:city": "tipaza",
+     "addr:country": "DZ",
+     "addr:state": "tipaza",
+     "addr:street": "Mohamed hachad Street شارع محمد حشاد",
+     "amenity": "fast_food",
+     "name": "Pizza Bella",
+     "name:ar": "بيتزا بيلا",
+     "name:fr": "Pizza Bella"
+    }
+   },
+   {
+    "type": "node",
+    "id": 14068775701,
+    "lat": 36.5905126,
+    "lon": 2.4502753,
+    "tags": {
+     "amenity": "restaurant",
+     "check_date": "2026-07-18",
+     "check_date:opening_hours": "2026-07-18",
+     "name": "Aloha vibes",
+     "opening_hours": "Mo-Sa 00:00-24:00",
+     "phone": "0675692521"
+    }
+   },
+   {
+    "type": "way",
+    "id": 332482436,
+    "center": {
+     "lat": 36.5930071,
+     "lon": 2.44966
+    },
+    "tags": {
+     "amenity": "restaurant",
+     "building": "yes",
+     "cuisine": "fish",
+     "name": "Casa Mia Poissonerie",
+     "name:fr": "Casa Mia Poissonerie",
+     "outdoor_seating": "yes"
+    }
+   },
+   {
+    "type": "way",
+    "id": 1172219410,
+    "center": {
+     "lat": 36.5912865,
+     "lon": 2.4554205
+    },
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "building": "yes",
+     "name": "Dolphino",
+     "name:fr": "Dolphino",
+     "source": "FB: Algerie Mapper Team : (Superadlen)"
+    }
+   }
+  ],
+  "oran_karantika": [
+   {
+    "type": "node",
+    "id": 2270864915,
+    "lat": 35.7026553,
+    "lon": -0.6409047,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "Le Titanic"
+    }
+   },
+   {
+    "type": "node",
+    "id": 3587003645,
+    "lat": 35.7045121,
+    "lon": -0.6377968,
+    "tags": {
+     "addr:city": "Oran",
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Aux Bons Amis"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4017323600,
+    "lat": 35.7048424,
+    "lon": -0.6366225,
+    "tags": {
+     "addr:city": "Oran",
+     "amenity": "restaurant",
+     "name": "Restaurant So Good",
+     "name:fr": "Restaurant So Good"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4435073394,
+    "lat": 35.7038404,
+    "lon": -0.6405894,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Barbaroussa",
+     "name:fr": "Barbaroussa"
+    }
+   },
+   {
+    "type": "node",
+    "id": 4501206089,
+    "lat": 35.7027787,
+    "lon": -0.6448281,
+    "tags": {
+     "addr:city": "وهران",
+     "addr:city:ar": "وهران",
+     "amenity": "restaurant",
+     "name": "Al Halabi الحلبي",
+     "name:ar": "الحلبي",
+     "name:en": "Al Halabi",
+     "name:fr": "Al Halabi"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5066506484,
+    "lat": 35.7052738,
+    "lon": -0.6367769,
+    "tags": {
+     "addr:city": "Oran",
+     "addr:country": "DZ",
+     "addr:postcode": "31000",
+     "addr:street": "Boulevard de Tripoli",
+     "amenity": "restaurant",
+     "name": "Yam-Yam",
+     "name:fr": "Yam-Yam"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5066513606,
+    "lat": 35.7051254,
+    "lon": -0.6366626,
+    "tags": {
+     "addr:city": "Oran",
+     "addr:country": "DZ",
+     "addr:postcode": "31000",
+     "addr:street": "Boulevard de Tripoli",
+     "amenity": "fast_food",
+     "name": "Le Cardinal",
+     "name:fr": "Le Cardinal",
+     "smoking": "yes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5296244921,
+    "lat": 35.7041131,
+    "lon": -0.635153,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "cuisine": "noodles;breakfast;arab;tea;coffee_shop",
+     "name": "Marmitta",
+     "name:fr": "Marmitta",
+     "opening_hours": "Mo-Su 09:00-24:00"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5523740821,
+    "lat": 35.7033726,
+    "lon": -0.644513,
+    "tags": {
+     "addr:country": "DZ",
+     "addr:housenumber": "27",
+     "addr:postcode": "31000",
+     "addr:street": "Rue des Soeurs Benslimane",
+     "amenity": "restaurant",
+     "name": "TRIP Restaurant",
+     "name:en": "trip restaurant -airline meals-",
+     "name:fr": "TRIP Restaurant",
+     "opening_hours": "Mo-Su 10:00-23:00"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5556171722,
+    "lat": 35.697142,
+    "lon": -0.6313929,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "مطعم الباي",
+     "name:ar": "مطعم الباي",
+     "name:en": "El Bey Restaurant",
+     "name:fr": "Resto El Bey"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5598499021,
+    "lat": 35.7012745,
+    "lon": -0.643736,
+    "tags": {
+     "addr:country": "DZ",
+     "addr:housenumber": "18",
+     "addr:street": "Rue Moulay Mohamed",
+     "amenity": "restaurant",
+     "name": "Karantika & Osbane كرنتيكا و عصبان",
+     "name:ar": "كرنتيكا و عصبان",
+     "name:fr": "Karantika & Osbane"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5637886124,
+    "lat": 35.69797,
+    "lon": -0.6459701,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "مونتيكارلو",
+     "name:ar": "مونتيكارلو",
+     "name:fr": "Montecarlo",
+     "opening_hours": "Sa-Th 11:30-17:00"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5637886127,
+    "lat": 35.6981657,
+    "lon": -0.6457882,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "restaurant",
+     "name": "مونتيكارلو 2",
+     "name:ar": "مونتيكارلو 2",
+     "name:fr": "Montecarlo 2"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5637886221,
+    "lat": 35.6997335,
+    "lon": -0.6467566,
+    "tags": {
+     "addr:city": "وهران",
+     "addr:city:ar": "وهران",
+     "amenity": "fast_food",
+     "name": "Le Palais",
+     "opening_hours:signed": "no"
+    }
+   },
+   {
+    "type": "node",
+    "id": 5838826586,
+    "lat": 35.698942,
+    "lon": -0.6490754,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "جيجلي",
+     "name:ar": "جيجلي",
+     "name:fr": "Jijeli"
+    }
+   },
+   {
+    "type": "node",
+    "id": 6003586216,
+    "lat": 35.7042375,
+    "lon": -0.6373052,
+    "tags": {
+     "amenity": "fast_food",
+     "name": "Illusia",
+     "name:fr": "Illusia"
+    }
+   },
+   {
+    "type": "node",
+    "id": 6742078686,
+    "lat": 35.7030674,
+    "lon": -0.6431803,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Fast Good BAB ERRAYANE",
+     "name:fr": "Restaurant Bab Errayane",
+     "opening_hours": "Sa-Th 11:30-22:00"
+    }
+   },
+   {
+    "type": "node",
+    "id": 7714653530,
+    "lat": 35.7042085,
+    "lon": -0.6234228,
+    "tags": {
+     "addr:city": "وهران",
+     "addr:city:ar": "وهران",
+     "addr:housenumber": "26",
+     "addr:postcode": "31000",
+     "addr:street": "شارع زوقاري علي",
+     "addr:street:ar": "شارع زوقاري علي",
+     "amenity": "restaurant",
+     "cuisine": "french;mediterranean",
+     "name": "Au Bouquet Garni Oran Chez Jug إلى الباقة المخرفة وهران عند يوغ",
+     "name:ar": "إلى الباقة المخرفة وهران عند يوغ",
+     "name:fr": "Au Bouquet Garni Oran Chez Jug",
+     "phone": "+213 561 63 43 01+"
+    }
+   },
+   {
+    "type": "node",
+    "id": 8536728817,
+    "lat": 35.6975755,
+    "lon": -0.6416778,
+    "tags": {
+     "amenity": "fast_food",
+     "name": "Cuisine Tunisienne محل أكل تونسي",
+     "name:fr": "Cuisine Tunisienne"
+    }
+   },
+   {
+    "type": "node",
+    "id": 9370082818,
+    "lat": 35.7000123,
+    "lon": -0.6184543,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Restaurant Ness Happy مطعم ناس هاپي",
+     "name:fr": "Restaurant Ness Happy"
+    }
+   },
+   {
+    "type": "node",
+    "id": 9550702405,
+    "lat": 35.7030685,
+    "lon": -0.6387876,
+    "tags": {
+     "addr:city": "وهران",
+     "addr:housenumber": "15",
+     "addr:postcode": "31000",
+     "addr:street": "Rue Ho Chi Minh",
+     "amenity": "restaurant",
+     "cuisine": "couscous",
+     "name": "Le Royaume du Couscous"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10676022421,
+    "lat": 35.7020952,
+    "lon": -0.6439004,
+    "tags": {
+     "air_conditioning": "yes",
+     "amenity": "restaurant",
+     "bar": "no",
+     "cuisine": "regional;soup;fast_food;couscous",
+     "delivery": "no",
+     "diet:halal": "yes",
+     "name": "Restaurant Les Voyageurs",
+     "name:ar": "مطعم المسافرين",
+     "name:en": "The Travelers' Restaurant",
+     "name:fr": "Restaurant Les Voyageurs",
+     "name:kab": "taneččit n imsebriden",
+     "opening_hours": "Sa-Th 11:00-10:00",
+     "outdoor_seating": "no",
+     "payment:cash": "yes",
+     "phone": "+213 668 25 44 97",
+     "takeaway": "yes"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10676971316,
+    "lat": 35.702957,
+    "lon": -0.6435912,
+    "tags": {
+     "addr:city": "Oran",
+     "addr:postcode": "31000",
+     "addr:street": "Rue Mohamed Khemisti شارع محمد خميستي",
+     "amenity": "restaurant",
+     "name": "Restaurant Mon Village"
+    }
+   },
+   {
+    "type": "node",
+    "id": 10678131484,
+    "lat": 35.6951233,
+    "lon": -0.6375661,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Pizzeria Western HollyWood",
+     "opening_hours": "Sa-Th 11:00-23:00"
+    }
+   },
+   {
+    "type": "node",
+    "id": 11406247524,
+    "lat": 35.6970134,
+    "lon": -0.6316036,
+    "tags": {
+     "addr:city": "Oran",
+     "addr:street": "Rue Bouhaous Mohamed",
+     "amenity": "restaurant",
+     "name": "Restaurants de l'ENTV",
+     "source": "FB: Algerie Mapper Team : (Superadlen)"
+    }
+   },
+   {
+    "type": "node",
+    "id": 11408674241,
+    "lat": 35.6872778,
+    "lon": -0.6402811,
+    "tags": {
+     "addr:country": "DZ",
+     "amenity": "fast_food",
+     "name": "Calentica",
+     "name:ar": "كارانطيطا",
+     "source": "FB: Algerie Mapper Team : (Superadlen)"
+    }
+   },
+   {
+    "type": "node",
+    "id": 12384427001,
+    "lat": 35.7017626,
+    "lon": -0.6443865,
+    "tags": {
+     "amenity": "restaurant",
+     "name": "Grillades El Soltane;مشاوي السلطان",
+     "name:ar": "مشاوي السلطان",
+     "name:fr": "Grillades El Soltane"
+    }
+   },
+   {
+    "type": "node",
+    "id": 14097572502,
+    "lat": 35.7036941,
+    "lon": -0.6405886,
+    "tags": {
+     "addr:street": "Rue Mohamed Khemisti ex Rue d'Alsace Lorraine شارع محمد خميستي",
+     "amenity": "restaurant",
+     "contact:facebook": "pilipili.tn",
+     "contact:instagram": "pilipili.tn",
+     "name": "Pili Pili Tunisien",
+     "opening_hours": "Sa-Th 11:00-00:00",
+     "phone": "0551757074",
+     "self_service": "no",
+     "website:menu": "http://pilipili.miyam.io"
+    }
+   },
+   {
+    "type": "way",
+    "id": 1177500528,
+    "center": {
+     "lat": 35.7031346,
+     "lon": -0.6422309
+    },
+    "tags": {
+     "addr:city": "Oran",
+     "addr:postcode": "31000",
+     "addr:street": "Rue Mohamed Khemisti شارع محمد خميستي",
+     "amenity": "restaurant",
+     "building": "yes",
+     "name": "Restaurant Mauritania",
+     "source": "FB: Algerie Mapper Team : (Superadlen)"
+    }
+   }
+  ],
+  "ghardaia_market": [
+   {
+    "type": "node",
+    "id": 11364946716,
+    "lat": 32.4836615,
+    "lon": 3.6798454,
+    "tags": {
+     "addr:city": "Ghardaïa",
+     "addr:postcode": "47000",
+     "addr:street": "Avenue de l'ALN",
+     "air_conditioning": "yes",
+     "amenity": "restaurant",
+     "cuisine": "pizza;burger;sandwich;chicken",
+     "delivery": "yes",
+     "name": "Restaurant El Zaïm;مطعم الزعيم",
+     "name:fr": "Restaurant El Zaïm",
+     "opening_hours": "Sa-Th 08:30-23:00",
+     "phone": "+213 550 47 47 16",
+     "takeaway": "yes",
+     "wheelchair": "yes"
+    }
+   }
+  ],
+  "ghardaia_folk_museum": [
+   {
+    "type": "way",
+    "id": 376095348,
+    "center": {
+     "lat": 32.5035163,
+     "lon": 3.6841345
+    },
+    "tags": {
+     "addr:city": "Ghardaïa",
+     "addr:postcode": "47000",
+     "amenity": "planetarium",
+     "building": "yes",
+     "name": "Planétarium de Ghardaia",
+     "name:ar": "القبة السماوية بغرداية",
+     "name:fr": "Planétarium de Ghardaia",
+     "tourism": "museum"
+    }
+   }
+  ],
+  "djanet_crafts_centre": [
+   {
+    "type": "node",
+    "id": 4529065143,
+    "lat": 24.554138,
+    "lon": 9.4862973,
+    "tags": {
+     "addr:city": "جانت",
+     "name": "متحف والتسجيل الطاسيلي",
+     "name:ar": "متحف والتسجيل الطاسيلي",
+     "name:en": "Tassili Museum & Registration",
+     "tourism": "museum"
+    }
+   },
+   {
+    "type": "way",
+    "id": 1462253398,
+    "center": {
+     "lat": 24.5543734,
+     "lon": 9.4860718
+    },
+    "tags": {
+     "addr:city": "جانت",
+     "building": "yes",
+     "name": "متحف الطاسيلي Musée Tassili",
+     "name:ar": "متحف الطاسيلي",
+     "name:fr": "Musée Tassili",
+     "source": "bing",
+     "tourism": "museum"
+    }
+   }
+  ]
+ }
+}

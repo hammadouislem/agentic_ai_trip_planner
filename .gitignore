@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+data/chroma_db/
+data/splits/
+data/interactions.csv
+data/items.csv
+training/*.pth
+training/*.npy
+training/lora_extractor*/

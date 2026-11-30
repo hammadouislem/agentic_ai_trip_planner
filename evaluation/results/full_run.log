@@ -1,0 +1,109 @@
+===== fetch_sources (2026-11-18 19:47:26) =====
+DuksMaps: 366 places
+Wikidata: 34 items
+  retry 1/3: 504
+  retry 2/3: 504
+  retry 1/3: 504
+  retry 1/3: 504
+  retry 2/3: 504
+  retry 3/3: 504
+  retry 1/3: 504
+  retry 2/3: 504
+  retry 1/3: 504
+  retry 2/3: 504
+  retry 3/3: 504
+  retry 1/3: 502
+  retry 1/3: 504
+  retry 1/3: 504
+  retry 2/3: 504
+  retry 1/3: 504
+OSM: 30 linked elements, 112 find candidates
+Raw sources in C:\Users\IT Doctor\Desktop\PROJECTS\TPs\Nouveau dossier\data\raw. Next: python -m data.build_catalog
+----- fetch_sources exit=0 after 719s
+===== build_catalog (2026-11-18 19:59:25) =====
+Wrote 130 places (48 seed + 82 DuksMaps additions) to C:\Users\IT Doctor\Desktop\PROJECTS\TPs\Nouveau dossier\data\attractions.json
+Dropped (no open-data record found): []
+Sourced opening hours: 4, sourced prices: 0, fee charged but amount unknown: 1
+----- build_catalog exit=0 after 1s
+===== build_docs (2026-11-18 19:59:26) =====
+Wrote 130 fact sheets to C:\Users\IT Doctor\Desktop\PROJECTS\TPs\Nouveau dossier\data\docs
+----- build_docs exit=0 after 0s
+===== rag_kb (2026-11-18 19:59:27) =====
+
+Q: opening hours of Timgad
+  - Timgad practical info: opening hours Mo-Su 09:00-17:00 (OpenStreetMap); admission price not available in open data; outdoor archaeological site, plan about 2.5 hours.
+  - Museum of Archaeological site of Timgad practical info: opening hours not available in open data; admission price not available in open data; indoor museum, plan about 1.5 hours.
+  - Agla practical info: opening hours not available in open data; admission price not available in open data; outdoor beach, plan about 3.0 hours.
+
+Q: where to eat seafood in Algiers
+  - Djemila (Setif): Djémila, formerly Cuicul, is a small mountain village in Algeria, near the northern coast east of Algiers, where some of the best preserved Roman ruins in North Africa are found. It is in the region bordering the Constantinois and Petite Kabylie.
+  - Bardo National Museum (Algiers): The Bardo National Museum of Prehistory and Ethnography, is a national museum located in Algiers, Algeria. It was originally a palace built by a wealthy exiled Tunisian, Hadj Mustapha ben Omar in the late 18th century.
+  - Bouchaoui (Algiers): هنا وين ضربوا جلطي ...مكان عائلي للرياضة الراحة و الاستجمام ...كاين مقاهي كاين لي كيوسك كاين لعواد كاين العاب للاطفال
+
+Q: indoor visit in Constantine when it rains
+  - Pont Sidi M'Cid (Constantine): Sidi M'Cid Bridge is a 164-metre-long (538 ft) suspension bridge across the Rhumel River in Constantine, Algeria. It was opened to traffic in April 1912 and until 1929 was the highest bridge in the world at 175 m (574 ft). The bridge was designed by French engineer Ferdinand Arnodin and links the Casbah to Sidi M'Cid hill. The bridge underwent restoration in 2000 when 12 of its cables were replaced by the Algerian company SAPTA.
+  - Ahmed Bey Palace (Constantine): Bey's Palace or Ahmad Bey Palace is a historic palace in Constantine, Algeria. The palace was one of the main sights during the selection of Constantine as Arab Capital of Culture in 2015.
+  - Ahmed Bey Palace practical info: opening hours not available in open data; admission price not available in open data; indoor palace, plan about 1.5 hours.
+----- rag_kb exit=0 after 3s
+===== run_eval (2026-11-18 19:59:30) =====
+[t01] I want to visit Batna for 2 days with 30000 DZD, traveling alone, I lo
+[t02] Je voudrais passer 3 jours à Constantine en famille avec 25 000 DA, on
+[t03] أريد زيارة الجزائر العاصمة لمدة 4 أيام بميزانية 60000 دينار مع زوجتي، 
+[t04] Habit nrouh l wahran 2 iyam m3a shabi, budget 15000 DA, nhab makla w t
+[t05] Planning a 3-day trip to Djanet as a couple, budget 40000 DZD, we are 
+[t06] Séjour de 2 jours à Ghardaïa, seul, budget 8000 DZD, j'adore la cultur
+[t07] Can you plan 5 days in Algiers for my family of four? Budget 100000 di
+[t08] رحلة إلى سطيف مدتها يومين، الميزانية 10000 دج، وحدي، مهتم بالتاريخ.
+[t09] Tipaza 3 iyam, 20k DA, m3a mrati. Nhab tarikh w l'plage.
+[t10] I'd like 2 days in Tlemcen with friends, about 12000 DZD, interested i
+[t11] Week-end de 2 jours à Oran en couple, 30 000 DA, culture et histoire.
+[t12] Family trip to Batna for 4 days, budget 20000 DZD (tight!), kids love 
+[t13] خطط لي رحلة 3 أيام في قسنطينة. ميزانيتي 15000 دينار وأسافر مع أصدقائي.
+[t14] One day in Algiers alone with 5000 DZD, I love architecture.
+[t15] Rani nkhamem nrouh djanet 4 jours b 80000 da m3a familti, nhab tabi3a 
+[t16] Proposez-moi un séjour de 3 jours à Tlemcen. Budget : 9000 dinars. Je 
+[t17] 6 days around Constantine as a couple, generous budget of 150000 DZD, 
+[t18] أريد زيارة غرداية لمدة 3 أيام بميزانية 30000 دينار. سأسافر مع عائلتي و
+[t19] Stif 2 iyam, 6000 DA, wahdi. Nhab l'architecture w tarikh bezzaf.
+[t20] Voyage de 4 jours à Tipaza entre amis, budget 45000 DZD, on s'intéress
+
+Extraction: {'json_validity': 1.0, 'n': 20, 'destination_accuracy': 1.0, 'destination_f1': 1.0, 'days_accuracy': 1.0, 'days_f1': 1.0, 'budget_dzd_accuracy': 1.0, 'budget_dzd_f1': 1.0, 'interests_accuracy': 0.95, 'interests_f1': 0.986, 'group_accuracy': 1.0, 'group_f1': 1.0, 'all_fields_accuracy': 0.99, 'macro_f1': 0.997}
+                constraint_satisfied  feasible  ok_budget  ok_hours  ok_daily_time  ok_unknown_ids  interest_match  grounding  tool_call_accuracy  n_stops  unknown_price_share  unknown_hours_share  latency_s
+system                                                                                                                                                                                                         
+full_system                      1.0       1.0        1.0       1.0           1.00             1.0           0.671      0.855                 1.0     8.30                  1.0                0.952      1.266
+no_recommender                   1.0       1.0        1.0       1.0           1.00             1.0           0.478      0.884                 1.0     8.25                  1.0                0.958      1.156
+no_rag                           1.0       1.0        1.0       1.0           1.00             1.0           0.671      0.000                 1.0     8.30                  1.0                0.952      0.916
+no_validator                     1.0       1.0        1.0       1.0           1.00             1.0           0.671      0.855                 1.0     8.30                  1.0                0.952      0.977
+plain_llm                        0.1       0.1        1.0       0.1           0.45             1.0           0.544      0.000                 NaN     8.60                  1.0                0.942      0.000
+
+Report: C:\Users\IT Doctor\Desktop\PROJECTS\TPs\Nouveau dossier\evaluation\results\system_report.md
+----- run_eval exit=0 after 91s
+===== eval_replan (2026-11-18 20:01:01) =====
+[t01] rain on day 2: local=True rule=True | ['Day 2: removed Ghoufi', 'Day 2: added El Gasaa at 13:30']
+[t01] timgad closed: local=True rule=True | ['Day 1: removed Timgad', 'Day 1: added El Gasaa at 12:15']
+[t02] rain on day 2: local=True rule=True | ['Day 2: removed Monument aux morts de Constantine', 'Day 2: removed Parc Tombeau Masinissa']
+[t02] sidi_mcid_bridge closed: local=True rule=True | ["Day 1: removed Pont Sidi M'Cid", 'Day 1: Ahmed Bey Palace moved 10:00 -> 09:00']
+[t03] rain on day 2: local=True rule=True | ['Day 2: removed Port Sablette', 'Day 2: removed Placette Kittani']
+[t03] casbah_algiers closed: local=True rule=True | ['Day 1: removed Casbah of Algiers', 'Day 1: added Royal Mausoleum of Mauretania at 14:45']
+[t04] rain on day 2: local=True rule=True | ['Day 2: removed Ain Turk', 'Day 2: removed Ei Marsa Vieux Port']
+[t04] front_de_mer_oran closed: local=True rule=True | ['Day 1: removed Esplanade front de mer', 'Day 1: added Santa Cruz chapel at 13:30']
+[t05] rain on day 2: local=True rule=True | ['Day 2: removed Erg Admer', 'Day 2: removed Ksar Azelouaz']
+[t05] tassili_najjer closed: local=True rule=True | ["Day 1: removed Tassili n'Ajjer", 'Day 1: added Sifar at 09:00']
+[t06] rain on day 2: local=True rule=True | ['Day 2: removed Parc Des Reptiles', 'Day 2: added Zelfana at 15:00']
+[t06] ghardaia_ksar closed: local=True rule=True | ["Day 1: removed M'zab", 'Day 1: added Zelfana at 15:45']
+[t07] rain on day 2: local=True rule=True | ['Day 2: removed Placette Kittani', 'Day 2: removed Port Sablette']
+[t07] casbah_algiers closed: local=True rule=True | ['Day 1: removed Casbah of Algiers', 'Day 1: added Bouchaoui at 14:30']
+[t08] rain on day 2: local=True rule=True | ['Day 2: removed Mont Tababourt', 'Day 2: removed Djbel Babour']
+[t08] djemila closed: local=True rule=True | ['Day 1: removed Djemila', 'Day 1: added Hammam El Sokhna at 15:45']
+[t09] rain on day 2: local=True rule=True | ['Day 2: removed Damous', 'Day 2: removed La Prsque Ile']
+[t09] tipasa_ruins closed: local=True rule=True | ['Day 1: removed Tipasa', 'Day 1: added Hadjret El Nos at 15:00']
+[t10] rain on day 2: local=True rule=True | ['Day 2: removed Grotte Beni Aad', 'Day 2: removed Cascade Lourit']
+[t10] mansourah closed: local=True rule=True | ['Day 1: removed Mansourah Mosque', 'Day 1: added Gueltet  Lahmam at 16:00']
+{'events': 20, 'only_affected_day': 1.0, 'rule_respected': 1.0}
+----- eval_replan exit=0 after 17s
+===== eval_reco_algeria (2026-11-18 20:01:18) =====
+Embedding-based systems skipped (No module named 'sentence_transformers'); install sentence-transformers and torch.
+201 DuksMaps users with >= 3 liked places, 366 places
+  popularity                     recall@10=0.234  ndcg@10=0.142
+  random                         recall@10=0.055  ndcg@10=0.028
+----- eval_reco_algeria exit=0 after 8s
