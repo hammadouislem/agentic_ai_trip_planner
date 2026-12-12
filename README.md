@@ -1,5 +1,12 @@
 # Agentic AI trip planner for Algeria
 
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-agent-1C3C3C)
+![Qwen2.5 QLoRA](https://img.shields.io/badge/Qwen2.5--1.5B-QLoRA-7B61FF)
+![MCP](https://img.shields.io/badge/MCP-FastMCP-0A7EA4)
+![FastAPI + React](https://img.shields.io/badge/FastAPI%20%2B%20React-demo-009688?logo=fastapi&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 Free-text request (EN / FR / AR / Darija) -> validated day-by-day itinerary, re-planned when conditions change.
 
 ```
@@ -7,6 +14,20 @@ request ─► extract (LoRA Qwen) ─► recommend (two-tower) ─► retrieve 
                                                                                         │
                                               END ◄── no errors / 2 loops ── validate (Python) ◄── replan
 ```
+
+## Results at a glance
+
+Colab T4 run: Qwen2.5-1.5B-Instruct + LoRA, MCP tools on, 20 test requests. Full tables: [`evaluation/results_colab/system_report.md`](evaluation/results_colab/system_report.md).
+
+| System | Constraints satisfied | Feasible plans | Grounding in sources | Latency (s) |
+|---|---|---|---|---|
+| **Full agent** (LoRA extractor + recommender + RAG + validator) | **1.00** | **1.00** | **0.94** | 6.9 |
+| Plain LLM (same base model, no tools) | 0.10 | 0.00 | 0.53 | 29.3 |
+
+* **Ablations.** Removing RAG drops grounding from 0.94 to 0.00 (paired bootstrap p < 0.001). Removing the recommender gives fewer stops per plan (−0.94, p = 0.017).
+* **Re-planning** (21 events: rain, closed site, budget cut): only the affected day is rebuilt in 100% of cases, the event rule is respected 100% of the time, and 90% of the original stops are kept.
+* **Extractor (LoRA ablation).** The fine-tuned extractor reaches ≥ 0.99 all-fields accuracy on the template test split. On 60 hand-written *hard* requests (typos, code-switching, missing fields) the best LoRA configurations score 0.78–0.79, below the keyword baseline (0.82). This is reported as a known limitation; see below.
+* **Recommender (real Algerian users, DuksMaps, 5 seeds).** The two-tower model with full-softmax loss gets NDCG@10 0.148 ± 0.015. That beats content-cosine (+0.097, p < 0.001) and is on par with popularity (+0.009, p = 0.60).
 
 ## Layout (one file = one job, < 150 lines, every function documented)
 
@@ -111,10 +132,19 @@ What open data does **not** have, and how the code handles it:
 
 Known cost = sum over stops of (`price_dzd` × group size) + km between consecutive stops × 20 DZD. Unknown prices count as 0, so this is a lower bound. The 20 DZD/km rate is an assumption. Group sizes: solo 1, couple 2, friends 3, family 4. Accommodation is assumed to be booked separately.
 
-## Known limits / to do before the report
+## Known limitations
 
 - Because most prices and hours are unknown, "constraint satisfied" means "satisfied for the facts we have". Report `unknown_price_share` and `unknown_hours_share` next to it.
 - The default embedder is now `paraphrase-multilingual-MiniLM-L12-v2` (DuksMaps text is Arabic/Darija). Recommender checkpoints record their embedder and warn on a mismatch; the Chroma index rebuilds when it changes.
 - The template data is easy: the keyword baseline scores 100% on it. Report extraction on `evaluation/hard_requests.json` (keyword baseline: 0.823 all-fields accuracy). The hard set was written by one person after reading the rules: add requests written by others.
 - `score` in the two-tower uses sigmoid(scale × cosine) with a learnable scale. Unit-length vectors cap a plain dot product at sigmoid(1) = 0.73.
 - Open-Meteo only forecasts about 16 days ahead. Later dates return an error and the planner assumes no rain.
+
+## Author
+
+**Islem Hammadou**, M2 Artificial Intelligence (Deep Learning module), Yahia Fares University of Médéa.
+[LinkedIn](https://www.linkedin.com/in/islem-hammadou) · [Hugging Face](https://huggingface.co/islemhu) · [Portfolio](https://portfolio-hammadou-islem.vercel.app)
+
+## License
+
+Code: MIT (see `LICENSE`). Data keeps the license of each source listed in *Data sources*.

@@ -8,3 +8,6 @@ data/items.csv
 training/*.pth
 training/*.npy
 training/lora_extractor*/
+
+# local tooling output
+graphify-out/
